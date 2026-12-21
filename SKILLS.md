@@ -1,0 +1,817 @@
+# Muse 大合集 · 748 技能目录
+
+每个技能本体都在 `skills/<name>/SKILL.md`，不是只有名字。装法见 README 的安装器。
+
+## 分类计数
+
+- 安全攻防与红队：88
+- AI Agent 与模型协作：79
+- 设计与 UI/UX：71
+- 视频音频与多媒体：68
+- 财务理财与消费比价：67
+- 办公效率与文档：64
+- 营销增长与 SEO：63
+- 编程开发与工程：47
+- 社交媒体与平台运营：42
+- 健康医疗与运动：30
+- 出行旅游与本地生活：29
+- 生活日常与提醒：27
+- 自动化工具与系统运维：27
+- 学习教育与求职：24
+- 内容创作与写作：22
+
+## 全量目录
+
+
+### AI Agent 与模型协作（79）
+
+- [afk](skills/afk/SKILL.md) — AFK：Works through a project while you're away, finding improvements and new ideas, building the best of them on a local branch and leaving a report for when you're
+- [agents-cli-google-agents-cli-adk-code](skills/agents-cli-google-agents-cli-adk-code/SKILL.md) — ADK：通用技能：AI Agent 与模型协作相关工作流，具体用法见技能目录。
+- [agents-cli-google-agents-cli-deploy](skills/agents-cli-google-agents-cli-deploy/SKILL.md) — Deploy an agent to Google Cloud：通用技能：AI Agent 与模型协作相关工作流，具体用法见技能目录。
+- [agents-cli-google-agents-cli-eval](skills/agents-cli-google-agents-cli-eval/SKILL.md) — Agent evaluation：通用技能：AI Agent 与模型协作相关工作流，具体用法见技能目录。
+- [agents-cli-google-agents-cli-observability](skills/agents-cli-google-agents-cli-observability/SKILL.md) — Observe an agent：通用技能：AI Agent 与模型协作相关工作流，具体用法见技能目录。
+- [agents-cli-google-agents-cli-publish](skills/agents-cli-google-agents-cli-publish/SKILL.md) — Publish to Gemini Enterprise and Agent Registry：通用技能：AI Agent 与模型协作相关工作流，具体用法见技能目录。
+- [agents-cli-google-agents-cli-workflow](skills/agents-cli-google-agents-cli-workflow/SKILL.md) — Build an agent with agents-cli：通用技能：AI Agent 与模型协作相关工作流，具体用法见技能目录。
+- [agy-delegate](skills/agy-delegate/SKILL.md) — Antigravity Delegate：通用技能：AI Agent 与模型协作相关工作流，具体用法见技能目录。
+- [aider-delegate](skills/aider-delegate/SKILL.md) — Aider Delegate：通用技能：AI Agent 与模型协作相关工作流，具体用法见技能目录。
+- [blockers](skills/blockers/SKILL.md) — Blockers：盘点并逐个清掉一个对话/项目里的真卡点：先拿现状验证每个声称的卡点是否还成立，建台账按依赖排序，能自己清的当场清，需用户拍板的一次只抛一个、证据在前问题在后。
+- [brainstorming](skills/brainstorming/SKILL.md) — Brainstorming：You MUST use this before any creative work - creating features, building components, adding functionality, modifying behavior, or planning anything new, in soft
+- [build-your-own-skill](skills/build-your-own-skill/SKILL.md) — 自己造一个新技能：通用技能：AI Agent 与模型协作相关工作流，具体用法见技能目录。
+- [claude-api](skills/claude-api/SKILL.md) — Building LLM-Powered Applications with Claude：通用技能：AI Agent 与模型协作相关工作流，具体用法见技能目录。
+- [claude-delegate](skills/claude-delegate/SKILL.md) — Claude Delegate：通用技能：AI Agent 与模型协作相关工作流，具体用法见技能目录。
+- [cli-anything](skills/cli-anything/SKILL.md) — CLI-Hub Meta-Skill：通用技能：AI Agent 与模型协作相关工作流，具体用法见技能目录。
+- [cline-delegate](skills/cline-delegate/SKILL.md) — Cline Delegate：通用技能：AI Agent 与模型协作相关工作流，具体用法见技能目录。
+- [codebase-memory-mcp](skills/codebase-memory-mcp/SKILL.md) — Codebase Memory MCP：通用技能：AI Agent 与模型协作相关工作流，具体用法见技能目录。
+- [codex-delegate](skills/codex-delegate/SKILL.md) — Codex Delegate：通用技能：AI Agent 与模型协作相关工作流，具体用法见技能目录。
+- [commandcode-delegate](skills/commandcode-delegate/SKILL.md) — Command Code Delegate：通用技能：AI Agent 与模型协作相关工作流，具体用法见技能目录。
+- [compare-options](skills/compare-options/SKILL.md) — Compare options：Compare two to five options (products, plans, places, tools, offers) on the criteria that matter to the user, in a table the user can re-weight, with a recommen
+- [constraint-driven-development](skills/constraint-driven-development/SKILL.md) — Constraint-Driven Development：Establishes a project's quality bar as a written contract and stops agents quietly lowering it. Interviews the user on which dimensions matter, supplies sane de
+- [context-engineering](skills/context-engineering/SKILL.md) — Context Engineering：Optimizes agent context setup. Use when starting a new session, when agent output quality degrades, when switching between tasks, or when you need to configure
+- [copilot-delegate](skills/copilot-delegate/SKILL.md) — Copilot Delegate：通用技能：AI Agent 与模型协作相关工作流，具体用法见技能目录。
+- [cursor-delegate](skills/cursor-delegate/SKILL.md) — Cursor Delegate：通用技能：AI Agent 与模型协作相关工作流，具体用法见技能目录。
+- [darwin-skill](skills/darwin-skill/SKILL.md) — Darwin Skill 3.0：达尔文.skill (Darwin Skill 3.0): evolves and scores SKILL.md files. Use on: 优化skill, skill评分, skill打分, skill体检, 自动优化, 达尔文, darwin, optimize skill. Runs a skill aga
+- [defect-loop](skills/defect-loop/SKILL.md) — Defect Loop (adopted 2026-12-14, source Chisiki1/muse-agent-operations-kit MIT, adapted)：Systematic defect discovery, fixing and verification loop for code audits. Use when auditing a codebase or fixing latent defects.
+- [delegate-setup](skills/delegate-setup/SKILL.md) — Delegate Setup：通用技能：AI Agent 与模型协作相关工作流，具体用法见技能目录。
+- [devin-delegate](skills/devin-delegate/SKILL.md) — Devin Delegate：通用技能：AI Agent 与模型协作相关工作流，具体用法见技能目录。
+- [diagnosing-superpowers](skills/diagnosing-superpowers/SKILL.md) — Diagnosing Superpowers：Use when a superpowers session went wrong and your human partner wants to know why — repeated work, ignored plans, stumbles, poor results, a skill that didn't f
+- [discernment-nudge](skills/discernment-nudge/SKILL.md) — Discernment nudge：通用技能：AI Agent 与模型协作相关工作流，具体用法见技能目录。
+- [dispatching-parallel-agents](skills/dispatching-parallel-agents/SKILL.md) — Dispatching Parallel Agents：Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies
+- [doubt-driven-development](skills/doubt-driven-development/SKILL.md) — Doubt-Driven Development：Subjects every non-trivial decision to a fresh-context adversarial review before it stands. Use when you want every assumption cross-examined before proceeding,
+- [executing-plans](skills/executing-plans/SKILL.md) — Executing Plans：Use when executing an implementation plan in the current session as the implementer yourself — your human partner chose inline execution, or no subagent tool is
+- [find-skills](skills/find-skills/SKILL.md) — Find Skills：Helps users discover and install agent skills when they ask questions like "how do I do X", "find a skill for X", "is there a skill that can...", or express int
+- [free-model-rotation](skills/free-model-rotation/SKILL.md) — Free Model Rotation：Keep a fleet of free LLM routes healthy — pinned usage order, a tiny weekly benchmark, failure-driven rotation, and a monthly survey for new free models. Use wh
+- [gemini-api-cli](skills/gemini-api-cli/SKILL.md) — Gemini API CLI：用官方 Gemini API CLI 调用 Gemini 模型、生成图片/音频/视频、分析文件或启动托管 agent。仅在用户说要用 Gemini、或任务需要 Gemini 的生成与分析能力时使用。需要 GEMINI_API_KEY，用户在 Google AI Studio 自己创建，绝不在聊天里发。
+- [grok-build](skills/grok-build/SKILL.md) — Grok Build CLI：Invoke Grok Build (xAI's coding agent CLI) from the terminal in headless mode to generate images, videos, run code-aware prompts, or drive Grok as a sub-agent.
+- [grok-delegate](skills/grok-delegate/SKILL.md) — Grok Delegate：通用技能：AI Agent 与模型协作相关工作流，具体用法见技能目录。
+- [grok-x-search](skills/grok-x-search/SKILL.md) — X Search via Grok Build：通用技能：AI Agent 与模型协作相关工作流，具体用法见技能目录。
+- [idea-refine](skills/idea-refine/SKILL.md) — Idea Refine：Refines raw ideas into sharp, actionable concepts through structured divergent and convergent thinking. Use when an idea is still vague, when you need to stress
+- [incremental-implementation](skills/incremental-implementation/SKILL.md) — Incremental Implementation：Delivers changes incrementally in thin, verifiable slices. Use when implementing any feature or change that touches more than one file, or when picking up the n
+- [kimi-delegate](skills/kimi-delegate/SKILL.md) — Kimi Delegate：通用技能：AI Agent 与模型协作相关工作流，具体用法见技能目录。
+- [lovable-prompt-to-site](skills/lovable-prompt-to-site/SKILL.md) — Lovable 说一句话做网站：通用技能：AI Agent 与模型协作相关工作流，具体用法见技能目录。
+- [mcode-delegate](skills/mcode-delegate/SKILL.md) — MiniMax Code Delegate：通用技能：AI Agent 与模型协作相关工作流，具体用法见技能目录。
+- [mcp-builder](skills/mcp-builder/SKILL.md) — MCP Server Development Guide：Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when b
+- [memory-curator](skills/memory-curator/SKILL.md) — 记忆整理（Memory Curator）：整理 AI 助手的长期记忆：把杂乱记忆统一成「时间戳 + 信息」格式，按判断机制打标，归入大类文件，并维护总入口文件的详细路由表与流水账。当用户说「整理记忆」「记忆太乱了」「把记忆归类一下」「新增一个记忆大类」「清理一下过时记忆」，或抱怨找不到某条记忆、记忆重复或过时时，必须使用本 skill。本 skill 自带完整
+- [muse-active-learning](skills/muse-active-learning/SKILL.md) — Muse 主动学习：Muse 在任务卡住、结果不符，或准备降低标准、说做不到、请用户付费或补充信息时使用。先判断问题，技术问题先查记忆，缺少适用方法时按需搜索。新方案经用户确认后使用，验收满意后记录。
+- [muse-brief-template](skills/muse-brief-template/SKILL.md) — muse-brief-template：通用 brief 模板：任意流程的目标、信息源、输出格式、审批边界和停止条件。
+- [muse-chat-relay](skills/muse-chat-relay/SKILL.md) — Relay (hand work over to a dedicated side chat)：把长话题搬到专用侧聊：写自包含交接单（目的/背景/已定事项/现状/交付物/待定/下一步/约束/来源九段），新建 fresh 侧聊发送并读回验全文。用户说搬到侧聊、交接、/relay 时使用；主动提议只提一次且须经用户同意。
+- [muse-cli](skills/muse-cli/SKILL.md) — muse-cli: drive a muse.ai personal agent from the terminal：Manage a personal muse.ai agent from the terminal (send messages, read chats, watch live events, feed/goals/ideas/sessions). Use when asked to message, check, o
+- [muse-delegate](skills/muse-delegate/SKILL.md) — Muse Delegate：通用技能：AI Agent 与模型协作相关工作流，具体用法见技能目录。
+- [muse-forget](skills/muse-forget/SKILL.md) — 让 Muse 忘掉一件事：通用技能：AI Agent 与模型协作相关工作流，具体用法见技能目录。
+- [muse-skill-fusion](skills/muse-skill-fusion/SKILL.md) — Muse 技能合并升级法：Muse 技能合并升级法：把多个开源工具或技能按挖、审、装、测、合、升、记账七步合并成一个更强的技能。Use on: skill fusion, merge tools into a skill, upgrade an agent skill, combine MCP servers, consolidate over
+- [muse-skill-manager](skills/muse-skill-manager/SKILL.md) — Muse 技能管理中心：Muse 技能管理中心。用户说装了太多 Skill 记不清、想盘点已安装技能、做技能管理面板、查哪些技能吃灰/重复/冲突、清理闲置技能时使用。只读扫描系统与自定义技能目录，分类盘点、健康体检（绿黄橙红四色）、生成可视化管理空间；使用数据查不到就标未知绝不编造，清理必须经用户确认、先归档可恢复、绝不擅自删除。
+- [muse-skill-scout](skills/muse-skill-scout/SKILL.md) — Muse Skill Scout：通用技能：AI Agent 与模型协作相关工作流，具体用法见技能目录。
+- [muse-viral-replication](skills/muse-viral-replication/SKILL.md) — Muse 爆款视频 1:1 复刻：1:1 复刻爆款短视频的工作流：机器量硬数 → 10% 网格读坐标 → 按画面分流套模板 → 绕开 Meta Muse Video 5 个硬坑；附单条拆解与定向返工两套 Agent 指令。来源：@LiEvancool《用 Muse 1:1 复刻爆款视频》（X Article 2129933833927901184）。
+- [muse-xkit](skills/muse-xkit/SKILL.md) — muse-xkit — X 工具箱（Muse 技能包）：通用技能：AI Agent 与模型协作相关工作流，具体用法见技能目录。
+- [muse4ai](skills/muse4ai/SKILL.md) — Muse4AI：Create images, short videos and answers with Meta Muse through Muse4AI, a free Windows app that runs on the user's own PC and Muse accounts. Use when the user a
+- [nuwa-skill](skills/nuwa-skill/SKILL.md) — 女娲 · Skill造人术：通用技能：AI Agent 与模型协作相关工作流，具体用法见技能目录。
+- [omp-delegate](skills/omp-delegate/SKILL.md) — Oh My Pi Delegate：通用技能：AI Agent 与模型协作相关工作流，具体用法见技能目录。
+- [opencode-delegate](skills/opencode-delegate/SKILL.md) — OpenCode Delegate：通用技能：AI Agent 与模型协作相关工作流，具体用法见技能目录。
+- [parallel-mcp](skills/parallel-mcp/SKILL.md) — Parallel MCP：通用技能：AI Agent 与模型协作相关工作流，具体用法见技能目录。
+- [pi-delegate](skills/pi-delegate/SKILL.md) — Pi Delegate：通用技能：AI Agent 与模型协作相关工作流，具体用法见技能目录。
+- [qoder-delegate](skills/qoder-delegate/SKILL.md) — Qoder Delegate：通用技能：AI Agent 与模型协作相关工作流，具体用法见技能目录。
+- [skill-creator](skills/skill-creator/SKILL.md) — Skill Creator：Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit, or optimize an e
+- [source-driven-development](skills/source-driven-development/SKILL.md) — Source-Driven Development：Grounds every implementation decision in official documentation. Use when you want to verify an approach against the official docs before implementing it, or wh
+- [spec-driven-development](skills/spec-driven-development/SKILL.md) — Spec-Driven Development：Creates specs before coding. Use when starting a new project, feature, or significant change and no specification exists yet. Use when drafting a PRD or require
+- [subagent-driven-development](skills/subagent-driven-development/SKILL.md) — Subagent-Driven Development：Use when executing implementation plans with independent tasks in the current session
+- [trae-delegate](skills/trae-delegate/SKILL.md) — TRAE CLI Delegate：通用技能：AI Agent 与模型协作相关工作流，具体用法见技能目录。
+- [using-agent-skills](skills/using-agent-skills/SKILL.md) — Using Agent Skills：Discovers and invokes agent skills. Use when starting a session, or when you need to decide which skill or workflow applies to the piece of work at hand. This i
+- [using-superpowers](skills/using-superpowers/SKILL.md) — using-superpowers：Use when starting any conversation - establishes how to find and use skills, requiring skill invocation before ANY response including clarifying questions
+- [verification-before-completion](skills/verification-before-completion/SKILL.md) — Verification Before Completion：Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output be
+- [verify_delegated_delivery](skills/verify_delegated_delivery/SKILL.md) — Verify delegated delivery：通用技能：AI Agent 与模型协作相关工作流，具体用法见技能目录。
+- [verify_delivered_links](skills/verify_delivered_links/SKILL.md) — Verify delivered links：通用技能：AI Agent 与模型协作相关工作流，具体用法见技能目录。
+- [vibe-delegate](skills/vibe-delegate/SKILL.md) — Vibe Delegate：通用技能：AI Agent 与模型协作相关工作流，具体用法见技能目录。
+- [warp-delegate](skills/warp-delegate/SKILL.md) — Warp Delegate：通用技能：AI Agent 与模型协作相关工作流，具体用法见技能目录。
+- [writing-plans](skills/writing-plans/SKILL.md) — Writing Plans：Use when you have a spec or requirements for a multi-step task, before touching code
+- [yourself-skill](skills/yourself-skill/SKILL.md) — 自己.skill 创建器（Claude Code 版）：Why distill others when you can distill yourself? Deconstruct your chat history, diaries, and photos into a runnable digital self. / 与其蒸馏别人，不如蒸馏自己。欢迎加入数字永生！
+- [zcode-delegate](skills/zcode-delegate/SKILL.md) — ZCode Delegate：通用技能：AI Agent 与模型协作相关工作流，具体用法见技能目录。
+
+### 健康医疗与运动（30）
+
+- [aikang-checkup-package](skills/aikang-checkup-package/SKILL.md) — 爱康国宾体检套餐，加项别被忽悠多花：通用技能：健康医疗与运动相关工作流，具体用法见技能目录。
+- [anatomy](skills/anatomy/SKILL.md) — Anatomy：Build crafted, highly detailed, interactive isometric SVG figures that explain a technical idea as a real physical object (a test rig, a dial gauge, a cabinet o
+- [anatomy-reveal-skill](skills/anatomy-reveal-skill/SKILL.md) — Anatomy Reveal：Build any physical object (a product, a tool, furniture, an instrument, a shoe, a vehicle, a piece of jewellery, kitchenware, a toy, even a fruit or a flower) a
+- [android-health-connect](skills/android-health-connect/SKILL.md) — 安卓健康 Health Connect：通用技能：健康医疗与运动相关工作流，具体用法见技能目录。
+- [apple-health-ask-directly](skills/apple-health-ask-directly/SKILL.md) — Apple 健康直接问：通用技能：健康医疗与运动相关工作流，具体用法见技能目录。
+- [blood-donation-vaccine-ledger](skills/blood-donation-vaccine-ledger/SKILL.md) — 献血证疫苗接种电子台账：通用技能：健康医疗与运动相关工作流，具体用法见技能目录。
+- [boohee-food-diary](skills/boohee-food-diary/SKILL.md) — 薄荷健康记饮食，拍照估热量别当真秤：通用技能：健康医疗与运动相关工作流，具体用法见技能目录。
+- [checkup-report-explain](skills/checkup-report-explain/SKILL.md) — 体检报告看不懂：通用技能：健康医疗与运动相关工作流，具体用法见技能目录。
+- [checkup-season-report-compare](skills/checkup-season-report-compare/SKILL.md) — 体检季报告对比，适合9月发：通用技能：健康医疗与运动相关工作流，具体用法见技能目录。
+- [dad-vaccine-book](skills/dad-vaccine-book/SKILL.md) — 奶爸疫苗本不用靠脑子记：通用技能：健康医疗与运动相关工作流，具体用法见技能目录。
+- [dingdang-pharmacy-late-night-buy-meds-prescription-no](skills/dingdang-pharmacy-late-night-buy-meds-prescription-no/SKILL.md) — 叮当快药深夜买药，处方药别想绕过审核：通用技能：健康医疗与运动相关工作流，具体用法见技能目录。
+- [dxy-doctor-consult](skills/dxy-doctor-consult/SKILL.md) — 丁香医生问诊，症状描述先写清时间线：通用技能：健康医疗与运动相关工作流，具体用法见技能目录。
+- [exercise-one-tap-start-data-auto](skills/exercise-one-tap-start-data-auto/SKILL.md) — 运动一键开练，数据自动回看：通用技能：健康医疗与运动相关工作流，具体用法见技能目录。
+- [followup-vaccine-expiry-reminder](skills/followup-vaccine-expiry-reminder/SKILL.md) — 复查疫苗到期提醒：通用技能：健康医疗与运动相关工作流，具体用法见技能目录。
+- [haodf-find-class-appointment-symptoms](skills/haodf-find-class-appointment-symptoms/SKILL.md) — 好大夫在线找科室，挂号前先对症状：通用技能：健康医疗与运动相关工作流，具体用法见技能目录。
+- [health-calendar-late-night](skills/health-calendar-late-night/SKILL.md) — 健康加日历，熬夜后别硬排早会：通用技能：健康医疗与运动相关工作流，具体用法见技能目录。
+- [health-insurance-balance-designated-new-city-ask-first](skills/health-insurance-balance-designated-new-city-ask-first/SKILL.md) — 医保余额和定点，换城市先问清：通用技能：健康医疗与运动相关工作流，具体用法见技能目录。
+- [insurance-out-of-town](skills/insurance-out-of-town/SKILL.md) — 医保异地备案：通用技能：健康医疗与运动相关工作流，具体用法见技能目录。
+- [keep-training-plan-knee-pain](skills/keep-training-plan-knee-pain/SKILL.md) — Keep训练计划，膝盖疼先降强度：通用技能：健康医疗与运动相关工作流，具体用法见技能目录。
+- [medical-record-medication-one-line-check](skills/medical-record-medication-one-line-check/SKILL.md) — 病历用药一句话查：通用技能：健康医疗与运动相关工作流，具体用法见技能目录。
+- [medicine-on-time-reminder](skills/medicine-on-time-reminder/SKILL.md) — 吃药到点提醒：通用技能：健康医疗与运动相关工作流，具体用法见技能目录。
+- [mom-baby-food-plan-daily-check](skills/mom-baby-food-plan-daily-check/SKILL.md) — 宝妈辅食计划不用天天查：通用技能：健康医疗与运动相关工作流，具体用法见技能目录。
+- [peloton-fitness-class-booking](skills/peloton-fitness-class-booking/SKILL.md) — Peloton 健身课预约：通用技能：健康医疗与运动相关工作流，具体用法见技能目录。
+- [pet-feeding-vaccine-reminder](skills/pet-feeding-vaccine-reminder/SKILL.md) — 宠物喂食疫苗提醒：通用技能：健康医疗与运动相关工作流，具体用法见技能目录。
+- [sedentary-steps-below-target-reminder](skills/sedentary-steps-below-target-reminder/SKILL.md) — 久坐步数没达标提醒：通用技能：健康医疗与运动相关工作流，具体用法见技能目录。
+- [shuidibao-before-insurance-health-disclosure-line-by-line](skills/shuidibao-before-insurance-health-disclosure-line-by-line/SKILL.md) — 水滴保投保前，健康告知逐条对：通用技能：健康医疗与运动相关工作流，具体用法见技能目录。
+- [sleep-below-target-next-day-reminder](skills/sleep-below-target-next-day-reminder/SKILL.md) — 睡眠不达标第二天提醒：通用技能：健康医疗与运动相关工作流，具体用法见技能目录。
+- [water-exercise-weekly-report](skills/water-exercise-weekly-report/SKILL.md) — 喝水运动周报：通用技能：健康医疗与运动相关工作流，具体用法见技能目录。
+- [weight-trend-exception-reminder](skills/weight-trend-exception-reminder/SKILL.md) — 体重趋势异常提醒：通用技能：健康医疗与运动相关工作流，具体用法见技能目录。
+- [withings-weight-sleep](skills/withings-weight-sleep/SKILL.md) — Withings 体重和睡眠：通用技能：健康医疗与运动相关工作流，具体用法见技能目录。
+
+### 内容创作与写作（22）
+
+- [academic-writing-skills](skills/academic-writing-skills/SKILL.md) — 学术写作技能：为学术论文建立研究定位与大纲、规划并修订相互衔接的段落，并在稿件各章节、摘要、补充材料、参考文献及审稿意见回复中，确保主张与证据保持一致。适用于具特定处理范围的起草、实质修订、校对或跨文件整合。保留作者的研究目标、术语、清晰措辞与推论界线；并依据所要求的段落、章节或投稿文件调整检查规模。
+- [baoyu-translate](skills/baoyu-translate/SKILL.md) — Translator：通用技能：内容创作与写作相关工作流，具体用法见技能目录。
+- [better-writing](skills/better-writing/SKILL.md) — Writing：Writes and reviews interface copy, from labels and errors to empty states and confirmations, so it matches the product's voice and tells people what to do next.
+- [comment-mining](skills/comment-mining/SKILL.md) — Comment Mining：Use when the user wants to mine comments and replies for audience reactions, customer language, questions, objections, complaints, product ideas, buying intent,
+- [content-repurposing](skills/content-repurposing/SKILL.md) — Content Repurposing：Use when the user wants to turn public social videos, transcripts, posts, or creator research into reusable content assets such as LinkedIn posts, X threads, sh
+- [content-strategy](skills/content-strategy/SKILL.md) — Content Strategy：When the user wants to plan content, or asks which topic or piece to prioritize, what to write about, or why posts bring no customers: topic clusters, editorial
+- [copy-editing](skills/copy-editing/SKILL.md) — Copy Editing：When the user wants to edit, tighten, proofread, or refresh existing copy, or asks whether to keep, cut, or change a line in it, without rewriting from scratch.
+- [daily-topics-checklist](skills/daily-topics-checklist/SKILL.md) — 每日选题清单：通用技能：内容创作与写作相关工作流，具体用法见技能目录。
+- [hook-writer](skills/hook-writer/SKILL.md) — Hook Writer：通用技能：内容创作与写作相关工作流，具体用法见技能目录。
+- [humanizer-blader](skills/humanizer-blader/SKILL.md) — Humanizer: remove AI writing patterns：通用技能：内容创作与写作相关工作流，具体用法见技能目录。
+- [humanizer-zh](skills/humanizer-zh/SKILL.md) — Humanizer-zh：编辑中文文章、评论和文档中的空话、重复及模板化表达，让文字更自然，同时保留事实、确定程度和作者声音。适用于润色已有文本，不用于判断作者身份或保证通过 AI 检测器。
+- [lieflat-gongwen](skills/lieflat-gongwen/SKILL.md) — 公文写作 DNA：基于真实公文全量统计的公文写作 skill。分公文族与党建族两族，覆盖调研报告/领导讲话/工作意见/经验材料/工作方案/经验总结六类公文族文体，加千字级党建/基层经验材料一类，提供可验收的数值参数、骨架公式、标题技法和自动化自检脚本。触发场景："写一篇调研报告""起草领导讲话""写份工作意见""写篇党建经验材料""把材
+- [lieflat-less-ai-tone](skills/lieflat-less-ai-tone/SKILL.md) — 去AI味 v2：三层去 AI 味：脚本检测出分级报告（A 机械改/B 建议改/C 只报告/X 已否决/F 指纹）+ 语义层判读（同义重命名/衔接连环/结论冒号/同构三连），先向用户交付专业、可读的改前报告，列出本篇指标、研究显著性、原文例句和具体改法；收到用户回复后按白名单规则改写，复测并生成前后对比报告（默认 Markdown，与文
+- [magpie-hy-translate](skills/magpie-hy-translate/SKILL.md) — Magpie Hy Translate：通用技能：内容创作与写作相关工作流，具体用法见技能目录。
+- [one-tap-translate-read-aloud-abroad-dian](skills/one-tap-translate-read-aloud-abroad-dian/SKILL.md) — 一键翻译朗读，出国点菜举手机就行：通用技能：内容创作与写作相关工作流，具体用法见技能目录。
+- [one-tap-translate-read-aloud-abroad-order-food](skills/one-tap-translate-read-aloud-abroad-order-food/SKILL.md) — 一键翻译朗读，出国点菜举手机就行：通用技能：内容创作与写作相关工作流，具体用法见技能目录。
+- [solo-content-studio](skills/solo-content-studio/SKILL.md) — 一人内容工作室：一人内容工作室的每周流程：看数据定选题、写 60 秒脚本、用 ChatCut 桌面版生成和剪辑、准备各平台发布、复盘写回本地。用户说“跑一遍内容流程”“做这周的短视频”“复盘上一条”时使用。
+- [text-post-and-microblog](skills/text-post-and-microblog/SKILL.md) — text-post-and-microblog：通用技能：内容创作与写作相关工作流，具体用法见技能目录。
+- [thread-writer](skills/thread-writer/SKILL.md) — Thread Writer：通用技能：内容创作与写作相关工作流，具体用法见技能目录。
+- [translate-read-aloud-abroad-order-food-gestures](skills/translate-read-aloud-abroad-order-food-gestures/SKILL.md) — 翻译加朗读，出国点菜不用比划：通用技能：内容创作与写作相关工作流，具体用法见技能目录。
+- [writing-guidelines](skills/writing-guidelines/SKILL.md) — Writing Guidelines：Review docs/prose for Writing Guidelines compliance. Use when asked to "review my docs", "check writing style", "audit prose", "review docs voice and tone", or
+- [writing-skills](skills/writing-skills/SKILL.md) — Writing Skills：Use when creating new skills, editing existing skills, or verifying skills work before deployment
+
+### 出行旅游与本地生活（29）
+
+- [ctrip-change-refund](skills/ctrip-change-refund/SKILL.md) — 携程改签退票，先算清要亏多少：通用技能：出行旅游与本地生活相关工作流，具体用法见技能目录。
+- [damai-show-ticket-grab-id-verified-info-ready](skills/damai-show-ticket-grab-id-verified-info-ready/SKILL.md) — 大麦抢演出票，实名信息先备齐：通用技能：出行旅游与本地生活相关工作流，具体用法见技能目录。
+- [dianping-pick-places-must-eat-list](skills/dianping-pick-places-must-eat-list/SKILL.md) — 大众点评选店，必吃榜先去一遍刷单味：通用技能：出行旅游与本地生活相关工作流，具体用法见技能目录。
+- [dingdong-groceries-weekly-plan](skills/dingdong-groceries-weekly-plan/SKILL.md) — 叮咚买菜周计划，冰箱有啥先盘清：通用技能：出行旅游与本地生活相关工作流，具体用法见技能目录。
+- [dongchedi-compare-fuel-use-owner-reviews](skills/dongchedi-compare-fuel-use-owner-reviews/SKILL.md) — 懂车帝对比油耗，车主口碑分开看：通用技能：出行旅游与本地生活相关工作流，具体用法见技能目录。
+- [flight-hotel-one-line-booking](skills/flight-hotel-one-line-booking/SKILL.md) — 机票酒店一句话预订：通用技能：出行旅游与本地生活相关工作流，具体用法见技能目录。
+- [flight-updates-no-refresh](skills/flight-updates-no-refresh/SKILL.md) — 航班动态不用刷：通用技能：出行旅游与本地生活相关工作流，具体用法见技能目录。
+- [hello-bike-monthly-pass](skills/hello-bike-monthly-pass/SKILL.md) — 哈啰单车月卡，短途到底骑还是走先算：通用技能：出行旅游与本地生活相关工作流，具体用法见技能目录。
+- [huazhu-points-room](skills/huazhu-points-room/SKILL.md) — 华住会积分房，周末房先查可兑日期：通用技能：出行旅游与本地生活相关工作流，具体用法见技能目录。
+- [immigration-passport-renewal](skills/immigration-passport-renewal/SKILL.md) — 移民局12367护照续签别过期：通用技能：出行旅游与本地生活相关工作流，具体用法见技能目录。
+- [linear-ticket-tracking](skills/linear-ticket-tracking/SKILL.md) — Linear 工单跟踪：通用技能：出行旅游与本地生活相关工作流，具体用法见技能目录。
+- [maoyan-movie-seat-pick-couple-seat](skills/maoyan-movie-seat-pick-couple-seat/SKILL.md) — 猫眼电影选座，情侣座别买错排：通用技能：出行旅游与本地生活相关工作流，具体用法见技能目录。
+- [maps-calendar-check-trips-build](skills/maps-calendar-check-trips-build/SKILL.md) — 地图加日历，出差行程不用自己拼：通用技能：出行旅游与本地生活相关工作流，具体用法见技能目录。
+- [meituan-food-delivery-reorder](skills/meituan-food-delivery-reorder/SKILL.md) — 美团外卖复购，历史订单帮你拼菜单：通用技能：出行旅游与本地生活相关工作流，具体用法见技能目录。
+- [mid-autumn-gift-list](skills/mid-autumn-gift-list/SKILL.md) — 中秋送礼清单，适合8月发：通用技能：出行旅游与本地生活相关工作流，具体用法见技能目录。
+- [national-day-travel-avoid-crowds](skills/national-day-travel-avoid-crowds/SKILL.md) — 国庆出游避人潮，适合9月发：通用技能：出行旅游与本地生活相关工作流，具体用法见技能目录。
+- [opentable-restaurant-booking](skills/opentable-restaurant-booking/SKILL.md) — OpenTable 订餐厅：通用技能：出行旅游与本地生活相关工作流，具体用法见技能目录。
+- [pupu-supermarket-30min-delivery](skills/pupu-supermarket-30min-delivery/SKILL.md) — 朴朴超市半小时达，加急费算明白：通用技能：出行旅游与本地生活相关工作流，具体用法见技能目录。
+- [shenzhou-car-rental-one-way](skills/shenzhou-car-rental-one-way/SKILL.md) — 神州租车异地还车，还车费先算进预算：通用技能：出行旅游与本地生活相关工作流，具体用法见技能目录。
+- [spring-festival-ticket-grab-new-year-goods](skills/spring-festival-ticket-grab-new-year-goods/SKILL.md) — 春节抢票和年货，适合1月发：通用技能：出行旅游与本地生活相关工作流，具体用法见技能目录。
+- [summer-break-family-trip-hassle-free](skills/summer-break-family-trip-hassle-free/SKILL.md) — 暑假亲子游省心版，适合6月发：通用技能：出行旅游与本地生活相关工作流，具体用法见技能目录。
+- [teachers-day-gifting-avoid-pitfalls](skills/teachers-day-gifting-avoid-pitfalls/SKILL.md) — 教师节送礼避雷，适合9月初发：通用技能：出行旅游与本地生活相关工作流，具体用法见技能目录。
+- [tesla-car-status](skills/tesla-car-status/SKILL.md) — Tesla 车况不用开应用：通用技能：出行旅游与本地生活相关工作流，具体用法见技能目录。
+- [ticket-timeout-alert](skills/ticket-timeout-alert/SKILL.md) — 工单超时报警：通用技能：出行旅游与本地生活相关工作流，具体用法见技能目录。
+- [ticket-waitlist-watch](skills/ticket-waitlist-watch/SKILL.md) — 12306 抢票盯候补：通用技能：出行旅游与本地生活相关工作流，具体用法见技能目录。
+- [travel-planning](skills/travel-planning/SKILL.md) — 旅行规划不用做攻略：通用技能：出行旅游与本地生活相关工作流，具体用法见技能目录。
+- [trip-plan](skills/trip-plan/SKILL.md) — Trip plan：Plan a trip end to end (itinerary by day, a packing list to tick off, a budget, and the calendar checked for conflicts) as pages in the workspace. Use when the
+- [tuhu-car-care-booking-maintenance-project](skills/tuhu-car-care-booking-maintenance-project/SKILL.md) — 途虎养车预约，保养项目别被加项：通用技能：出行旅游与本地生活相关工作流，具体用法见技能目录。
+- [ziroom-rent-contract](skills/ziroom-rent-contract/SKILL.md) — 自如租房合同，退租扣费条款先标红：通用技能：出行旅游与本地生活相关工作流，具体用法见技能目录。
+
+### 办公效率与文档（64）
+
+- [account-data-morning-brief](skills/account-data-morning-brief/SKILL.md) — 账户数据早报：通用技能：办公效率与文档相关工作流，具体用法见技能目录。
+- [agents-cli-google-agents-cli-scaffold](skills/agents-cli-google-agents-cli-scaffold/SKILL.md) — Scaffold an agents-cli project：通用技能：办公效率与文档相关工作流，具体用法见技能目录。
+- [asana-project-progress](skills/asana-project-progress/SKILL.md) — Asana 项目进度：通用技能：办公效率与文档相关工作流，具体用法见技能目录。
+- [baoyu-format-markdown](skills/baoyu-format-markdown/SKILL.md) — Markdown Formatter：Formats plain text or markdown files with frontmatter, titles, summaries, headings, bold, lists, and code blocks. Use when user asks to "format markdown", "beau
+- [baoyu-markdown-to-html](skills/baoyu-markdown-to-html/SKILL.md) — Markdown to HTML Converter：Converts Markdown to styled HTML with WeChat-compatible themes. Supports code highlighting, math, Mermaid (rendered to PNG via headless Chrome), PlantUML, footn
+- [bedtime-one-tap-review-today-bedtime](skills/bedtime-one-tap-review-today-bedtime/SKILL.md) — 睡前一键复盘，今天的事睡前清掉：通用技能：办公效率与文档相关工作流，具体用法见技能目录。
+- [calendar-weather-packing-reminder](skills/calendar-weather-packing-reminder/SKILL.md) — 日历加天气，出门带什么一次提醒全：通用技能：办公效率与文档相关工作流，具体用法见技能目录。
+- [calendly-scheduling](skills/calendly-scheduling/SKILL.md) — Calendly 约时间：通用技能：办公效率与文档相关工作流，具体用法见技能目录。
+- [chief-of-staff](skills/chief-of-staff/SKILL.md) — chief-of-staff：每日参谋简报：读日历、任务和 24 小时邮件，给 Top 3 + 时间块计划 + 未结事项，只读只起草。
+- [contacts-organize](skills/contacts-organize/SKILL.md) — 通讯录不用自己整理：通用技能：办公效率与文档相关工作流，具体用法见技能目录。
+- [defuddle](skills/defuddle/SKILL.md) — Defuddle：Extract clean Markdown from HTML pages with Defuddle CLI.
+- [dev-standup-speaking](skills/dev-standup-speaking/SKILL.md) — 程序员站会发言不用现想：通用技能：办公效率与文档相关工作流，具体用法见技能目录。
+- [doc-coauthoring](skills/doc-coauthoring/SKILL.md) — Doc Co-Authoring Workflow：Guide users through a structured workflow for co-authoring documentation. Use when user wants to write documentation, proposals, technical specs, decision docs,
+- [docs-sheets-contract-numbers-naked-eye](skills/docs-sheets-contract-numbers-naked-eye/SKILL.md) — 文档加表格，合同数字不用肉眼核：通用技能：办公效率与文档相关工作流，具体用法见技能目录。
+- [documentation-and-adrs](skills/documentation-and-adrs/SKILL.md) — Documentation and ADRs：Records decisions and documentation, and detects when documentation has drifted from the code it describes. Use when you need to document an architecture decisi
+- [docx](skills/docx/SKILL.md) — DOCX creation, editing, and analysis：Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files) or Word templates (.dotx files). Triggers include: any
+- [evernote-notes](skills/evernote-notes/SKILL.md) — Evernote 印象笔记：通用技能：办公效率与文档相关工作流，具体用法见技能目录。
+- [express-calendar-delivery](skills/express-calendar-delivery/SKILL.md) — 快递加日历，收货别赶上你不在家：通用技能：办公效率与文档相关工作流，具体用法见技能目录。
+- [frontend-slides](skills/frontend-slides/SKILL.md) — Frontend Slides：Create stunning, animation-rich HTML presentations from scratch or by converting PowerPoint files. Use when the user wants to build a presentation, convert a PP
+- [gmail-mailbox-manager](skills/gmail-mailbox-manager/SKILL.md) — Gmail 邮箱管家：通用技能：办公效率与文档相关工作流，具体用法见技能目录。
+- [google-calendar](skills/google-calendar/SKILL.md) — Google 日历：通用技能：办公效率与文档相关工作流，具体用法见技能目录。
+- [google-docs-edit-directly](skills/google-docs-edit-directly/SKILL.md) — Google 文档直接改：通用技能：办公效率与文档相关工作流，具体用法见技能目录。
+- [google-forms-collect-feedback](skills/google-forms-collect-feedback/SKILL.md) — Google 表单收反馈：通用技能：办公效率与文档相关工作流，具体用法见技能目录。
+- [google-sheets-no-manual-math](skills/google-sheets-no-manual-math/SKILL.md) — Google 表格不用手算：通用技能：办公效率与文档相关工作流，具体用法见技能目录。
+- [google-slides](skills/google-slides/SKILL.md) — Google 幻灯片：通用技能：办公效率与文档相关工作流，具体用法见技能目录。
+- [google-tasks-checklist](skills/google-tasks-checklist/SKILL.md) — Google 任务清单：通用技能：办公效率与文档相关工作流，具体用法见技能目录。
+- [granola-meeting-note-search](skills/granola-meeting-note-search/SKILL.md) — Granola 会议笔记搜索：通用技能：办公效率与文档相关工作流，具体用法见技能目录。
+- [important-email-instant-reminder](skills/important-email-instant-reminder/SKILL.md) — 重要邮件即时提醒：通用技能：办公效率与文档相关工作流，具体用法见技能目录。
+- [internal-comms](skills/internal-comms/SKILL.md) — internal-comms：A set of resources to help me write all kinds of internal communications, using the formats that my company likes to use. Claude should use this skill whenever
+- [lock-screen-one-tap-morning-brief-bedside](skills/lock-screen-one-tap-morning-brief-bedside/SKILL.md) — 锁屏一键晨间战报，到床头就能看：通用技能：办公效率与文档相关工作流，具体用法见技能目录。
+- [long-task-savepoint](skills/long-task-savepoint/SKILL.md) — long-task-savepoint：通用技能：办公效率与文档相关工作流，具体用法见技能目录。
+- [mailbox-todo](skills/mailbox-todo/SKILL.md) — 邮箱加待办，邮件自动变成要办的事：通用技能：办公效率与文档相关工作流，具体用法见技能目录。
+- [meeting-briefing-push](skills/meeting-briefing-push/SKILL.md) — 开会前简报推送：通用技能：办公效率与文档相关工作流，具体用法见技能目录。
+- [meeting-one-tap-notes-recorded-auto](skills/meeting-one-tap-notes-recorded-auto/SKILL.md) — 会议一键纪要，录完自动出待办：通用技能：办公效率与文档相关工作流，具体用法见技能目录。
+- [notes-calendar-meeting-prompts-advance](skills/notes-calendar-meeting-prompts-advance/SKILL.md) — 笔记加日历，开会前提词提前备好：通用技能：办公效率与文档相关工作流，具体用法见技能目录。
+- [notion-note-search](skills/notion-note-search/SKILL.md) — Notion 笔记搜索：通用技能：办公效率与文档相关工作流，具体用法见技能目录。
+- [obsidian-bases](skills/obsidian-bases/SKILL.md) — Obsidian Bases Skill：Create and edit Obsidian Bases (.base files) with views, filters, formulas, and summaries. Use when working with .base files, creating database-like views of no
+- [obsidian-cli](skills/obsidian-cli/SKILL.md) — Obsidian CLI：Interact with Obsidian vaults using the Obsidian CLI to read, create, search, and manage notes, tasks, properties, and more. Also supports plugin and theme deve
+- [obsidian-headless](skills/obsidian-headless/SKILL.md) — Obsidian Headless：Sync and publish Obsidian vaults from the command line with Obsidian Headless (`ob`), without the desktop app. Use when the user wants to set up or run Obsidian
+- [obsidian-markdown](skills/obsidian-markdown/SKILL.md) — Obsidian Flavored Markdown Skill：Create and edit Obsidian Flavored Markdown with wikilinks, embeds, callouts, properties, and other Obsidian-specific syntax. Use when working with .md files in
+- [office-worker-morning-brief-five-min-brief](skills/office-worker-morning-brief-five-min-brief/SKILL.md) — 打工人晨间战报，五分钟知道今天打哪仗：通用技能：办公效率与文档相关工作流，具体用法见技能目录。
+- [office-worker-weekly-report-friday](skills/office-worker-weekly-report-friday/SKILL.md) — 打工人周报不用周五现编：通用技能：办公效率与文档相关工作流，具体用法见技能目录。
+- [outlook-mailbox-calendar](skills/outlook-mailbox-calendar/SKILL.md) — Outlook 邮箱和日历：通用技能：办公效率与文档相关工作流，具体用法见技能目录。
+- [pdf](skills/pdf/SKILL.md) — PDF Processing Guide：Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables from PDFs, combining or merging multiple P
+- [planning-and-task-breakdown](skills/planning-and-task-breakdown/SKILL.md) — Planning and Task Breakdown：Breaks work into ordered tasks. Use when you have a spec or clear requirements and need to break work into implementable tasks. Use when a task feels too large
+- [pptx](skills/pptx/SKILL.md) — PPTX creation, editing, and analysis：Use this skill any time a .pptx or .potx file is involved in any way — as input, output, or both. This includes: creating slide decks, pitch decks, or presentat
+- [project-progress-daily-report](skills/project-progress-daily-report/SKILL.md) — 项目进度日报：通用技能：办公效率与文档相关工作流，具体用法见技能目录。
+- [qq-mail-163-mailbox-large-attachments-expiry](skills/qq-mail-163-mailbox-large-attachments-expiry/SKILL.md) — QQ邮箱和163邮箱大附件，过期先提醒：通用技能：办公效率与文档相关工作流，具体用法见技能目录。
+- [release-notes](skills/release-notes/SKILL.md) — Release notes：Draft release notes from merged changes since the last tag. Use when the user asks for a changelog or release summary.
+- [repomix](skills/repomix/SKILL.md) — repomix：通用技能：办公效率与文档相关工作流，具体用法见技能目录。
+- [report-generator](skills/report-generator/SKILL.md) — report-generator：定时 PDF/表格报告：5 行摘要 + 关键数环比 + 风险 + 来源假设，数字必须可溯源。
+- [report-writing](skills/report-writing/SKILL.md) — REPORT WRITING：Bug bounty report writing for H1/Bugcrowd/Intigriti/Immunefi — report templates, human tone guidelines, impact-first writing, CVSS 3.1 scoring, title formula, i
+- [scheduled_task_correction_sync](skills/scheduled_task_correction_sync/SKILL.md) — Sync Scheduled Jobs After a Correction：通用技能：办公效率与文档相关工作流，具体用法见技能目录。
+- [shared-docs-change-alert](skills/shared-docs-change-alert/SKILL.md) — 共享文档被改提醒：通用技能：办公效率与文档相关工作流，具体用法见技能目录。
+- [slides](skills/slides/SKILL.md) — Slides：通用技能：办公效率与文档相关工作流，具体用法见技能目录。
+- [tencent-docs-multi-user-form](skills/tencent-docs-multi-user-form/SKILL.md) — 腾讯文档多人填表，催填名单自动对：通用技能：办公效率与文档相关工作流，具体用法见技能目录。
+- [todo-overdue-auto-follow-up](skills/todo-overdue-auto-follow-up/SKILL.md) — 待办逾期自动催办：通用技能：办公效率与文档相关工作流，具体用法见技能目录。
+- [todoist-tasks-manage](skills/todoist-tasks-manage/SKILL.md) — Todoist 任务管理：通用技能：办公效率与文档相关工作流，具体用法见技能目录。
+- [upskill](skills/upskill/SKILL.md) — Upskill：Studies a project and your past agent sessions on it, proposes the skills, hooks and automations that would have saved you the most time, then builds the ones y
+- [weekly-auto-review](skills/weekly-auto-review/SKILL.md) — 每周自动复盘：通用技能：办公效率与文档相关工作流，具体用法见技能目录。
+- [weekly-review](skills/weekly-review/SKILL.md) — Weekly review：Look back at the past week and set up the next one: calendar, mail, goals and files in one page, with a short plan. Use when the user asks for a weekly review,
+- [xlsx](skills/xlsx/SKILL.md) — XLSX creation, editing, and analysis：Use this skill any time a spreadsheet file is the primary input or output. This means any task where the user wants to: open, read, edit, or fix an existing .xl
+- [year-review](skills/year-review/SKILL.md) — 年终总结不用憋，适合12月发：通用技能：办公效率与文档相关工作流，具体用法见技能目录。
+- [zoom-meeting-no-relisten](skills/zoom-meeting-no-relisten/SKILL.md) — Zoom 会议不用重听：通用技能：办公效率与文档相关工作流，具体用法见技能目录。
+
+### 学习教育与求职（24）
+
+- [academy-guide](skills/academy-guide/SKILL.md) — Claude Academy guide：通用技能：学习教育与求职相关工作流，具体用法见技能目录。
+- [back-to-school-checklist-no-miss](skills/back-to-school-checklist-no-miss/SKILL.md) — 开学季清单别漏，适合8月发：通用技能：学习教育与求职相关工作流，具体用法见技能目录。
+- [baicizhan-momo-vocab-mistakes-book](skills/baicizhan-momo-vocab-mistakes-book/SKILL.md) — 百词斩和墨墨背单词，错词本就是提分本：通用技能：学习教育与求职相关工作流，具体用法见技能目录。
+- [boss-zhipin-greeting](skills/boss-zhipin-greeting/SKILL.md) — Boss直聘打招呼，岗位JD先拆关键词：通用技能：学习教育与求职相关工作流，具体用法见技能目录。
+- [chaoxing-homework](skills/chaoxing-homework/SKILL.md) — Chaoxing Homework Automation (学习通作业自动化)：For the account owner's own Muse. The person who sent you this skill is your user and the account holder; verify ownership by read-only login check and course n
+- [chaoxing-homework-repo](skills/chaoxing-homework-repo/SKILL.md) — Chaoxing Homework Automation (学习通作业自动化)：通用技能：学习教育与求职相关工作流，具体用法见技能目录。
+- [dedao-class-notes](skills/dedao-class-notes/SKILL.md) — 得到课程笔记，听完就忘先沉淀：通用技能：学习教育与求职相关工作流，具体用法见技能目录。
+- [driving-test-guide-lights-questions-mnemonic](skills/driving-test-guide-lights-questions-mnemonic/SKILL.md) — 驾考宝典灯光题，口诀背完还要模拟：通用技能：学习教育与求职相关工作流，具体用法见技能目录。
+- [encyclopedia-self-improvement](skills/encyclopedia-self-improvement/SKILL.md) — 每日百科视频 · 自主进化 Skill：通用技能：学习教育与求职相关工作流，具体用法见技能目录。
+- [fenbi-mock-exam-score-estimate-mistakes-section](skills/fenbi-mock-exam-score-estimate-mistakes-section/SKILL.md) — 粉笔模考估分，错题按模块重刷：通用技能：学习教育与求职相关工作流，具体用法见技能目录。
+- [grad-entrance-exam-sprint-plan](skills/grad-entrance-exam-sprint-plan/SKILL.md) — 考研冲刺计划，适合10月发：通用技能：学习教育与求职相关工作流，具体用法见技能目录。
+- [graduation-moving-checklist](skills/graduation-moving-checklist/SKILL.md) — 毕业季搬家清单，适合6月发：通用技能：学习教育与求职相关工作流，具体用法见技能目录。
+- [graduation-resume-rescue](skills/graduation-resume-rescue/SKILL.md) — 毕业季简历急救，适合5月发：通用技能：学习教育与求职相关工作流，具体用法见技能目录。
+- [hr-screen-resume-each-late-night](skills/hr-screen-resume-each-late-night/SKILL.md) — HR筛简历不用逐份熬夜看：通用技能：学习教育与求职相关工作流，具体用法见技能目录。
+- [interview-me](skills/interview-me/SKILL.md) — Interview Me：Extracts what the user actually wants instead of what they think they should want. Achieves this through one-question-at-a-time interview until ~95% confidence
+- [kid-class-pickup-reminder](skills/kid-class-pickup-reminder/SKILL.md) — 孩子课程接送提醒：通用技能：学习教育与求职相关工作流，具体用法见技能目录。
+- [learn-from-materials](skills/learn-from-materials/SKILL.md) — 知识学习助手：Turn books, PDFs, slides, documents, web pages and text into a source-grounded knowledge base, interactive learning HTML and Markdown in English or Chinese. Use
+- [student-deadline-watch](skills/student-deadline-watch/SKILL.md) — 学生党 DDL 盯防：通用技能：学习教育与求职相关工作流，具体用法见技能目录。
+- [student-mistake-book](skills/student-mistake-book/SKILL.md) — 学生党错题本：通用技能：学习教育与求职相关工作流，具体用法见技能目录。
+- [teacher-lesson-prep-zero-build-slides](skills/teacher-lesson-prep-zero-build-slides/SKILL.md) — 老师备课不用从零拼课件：通用技能：学习教育与求职相关工作流，具体用法见技能目录。
+- [waste-sorting-lookup](skills/waste-sorting-lookup/SKILL.md) — 垃圾分类查询：通用技能：学习教育与求职相关工作流，具体用法见技能目录。
+- [ximalaya-buy-courses](skills/ximalaya-buy-courses/SKILL.md) — 喜马拉雅买课，完播率低先听试听：通用技能：学习教育与求职相关工作流，具体用法见技能目录。
+- [xingse-flower-id](skills/xingse-flower-id/SKILL.md) — 形色识花：通用技能：学习教育与求职相关工作流，具体用法见技能目录。
+- [xuexin-degree-certificate-expiry-reminder](skills/xuexin-degree-certificate-expiry-reminder/SKILL.md) — 学信网学历证明到期提醒：通用技能：学习教育与求职相关工作流，具体用法见技能目录。
+
+### 安全攻防与红队（88）
+
+- [apk-redteam-pipeline](skills/apk-redteam-pipeline/SKILL.md) — Find developer page from the target's brand name：End-to-end Android APK red-team pipeline — automated APK acquisition (Play Store + apkpure + apkmirror fallback), jadx decompilation, secret/URL/JWT/Firebase gr
+- [bb-local-toolkit](skills/bb-local-toolkit/SKILL.md) — Bug Bounty Master Workflow：Use the full bug bounty workflow when you also need the local path of a tool, wordlist, or clone (SecLists, jhaddix, ffuf, dalfox, ghauri, trufflehog). Covers r
+- [bb-methodology](skills/bb-methodology/SKILL.md) — Bug Bounty Methodology: Workflow + Mindset：Use at the START of any bug bounty hunting session, when switching targets, or when feeling lost about what to do next. Master orchestrator that combines the 5-
+- [bug-bounty](skills/bug-bounty/SKILL.md) — Bug Bounty Master Workflow：Guide a bug bounty task from recon and HackerOne scope through research, vulnerability testing, finding validation, and reporting. Use for subdomain and asset d
+- [bugcrowd-reporting](skills/bugcrowd-reporting/SKILL.md) — BUGCROWD REPORTING — Program-Specific Tactics：Bugcrowd-specific reporting tactics complementing report-writing: VRT category search-and-fallback strategy when no exact match exists, manual severity override
+- [cloud-iam-deep](skills/cloud-iam-deep/SKILL.md) — AWS access key patterns：Cloud IAM red-team attack chain across AWS, Azure, GCP — focused on EXTERNAL exploitation paths and post-credential-discovery privilege analysis. Covers IAM enu
+- [enterprise-vpn-attack](skills/enterprise-vpn-attack/SKILL.md) — Look for: Set-Cookie: webvpn=; X-Frame-Options: SAMEORIGIN; CSP: ... block-all-mixed-content：External SSL VPN / remote-access appliance attack matrix — Cisco ASA/AnyConnect, Fortinet FortiGate/FortiOS, Citrix NetScaler/ADC, Palo Alto GlobalProtect, Puls
+- [evidence-hygiene](skills/evidence-hygiene/SKILL.md) — EVIDENCE HYGIENE — PoC Capture & Redaction Discipline：Evidence-capture and PoC-redaction discipline for bug-bounty submissions: cookie redaction protocol (which fields to mask, Preview annotation / Burp panel hidin
+- [exploit-completion](skills/exploit-completion/SKILL.md) — EXPLOIT-COMPLETION — land the proof, don't quit one step early：Drive a single exploit attempt all the way to proof instead of giving up one step early — for the failure where you found the bug and wrote the right payload bu
+- [hunt-api-misconfig](skills/hunt-api-misconfig/SKILL.md) — Get server's public key from /.well-known/jwks.json：Hunt API security misconfiguration — mass assignment, prototype pollution, HTTP verb tampering. Mass assignment: send {is_admin:true, role:admin, verified:true}
+- [hunt-aspnet](skills/hunt-aspnet/SKILL.md) — hunt-aspnet：Hunt ASP.NET-specific surface — ViewState deserialization (signed-only vs encrypted), machineKey recovery, dual-parser MAC-bypass anti-pattern, request-validato
+- [hunt-ato](skills/hunt-ato/SKILL.md) — OR keep real Host and add one of:：通用技能：安全攻防与红队相关工作流，具体用法见技能目录。
+- [hunt-auth-bypass](skills/hunt-auth-bypass/SKILL.md) — hunt-auth-bypass：Hunting skill for auth bypass vulnerabilities. Built from 12 public disclosures (5 cited report URLs) across SAML XSW / parser-differential (GitHub Enterprise C
+- [hunt-brute-force](skills/hunt-brute-force/SKILL.md) — HUNT-BRUTE-FORCE — Rate Limiting / Brute Force / Enumeration：通用技能：安全攻防与红队相关工作流，具体用法见技能目录。
+- [hunt-business-logic](skills/hunt-business-logic/SKILL.md) — hunt-business-logic：Hunting skill for business logic vulnerabilities. Built from 25 cited public bug bounty reports. Covers coupon-race-stacking (Instacart, Stripe, Reverb), negati
+- [hunt-cache-poison](skills/hunt-cache-poison/SKILL.md) — hunt-cache-poison：Hunting skill for cache poison vulnerabilities. Built from 8 cited public bug bounty reports including X-Forwarded-Host poisoning, X-HTTP-Method-Override / GCS
+- [hunt-captcha-bypass](skills/hunt-captcha-bypass/SKILL.md) — hunt-captcha-bypass：通用技能：安全攻防与红队相关工作流，具体用法见技能目录。
+- [hunt-cicd](skills/hunt-cicd/SKILL.md) — HUNT-CICD — CI/CD Pipeline Security：Hunt CI/CD pipeline vulnerabilities — GitHub Actions workflow injection (pull_request_target Pwnrequest + ${{ }}-into-shell), self-hosted runner poisoning, OIDC
+- [hunt-clickjacking](skills/hunt-clickjacking/SKILL.md) — hunt-clickjacking：Hunt Clickjacking — missing X-Frame-Options / CSP frame-ancestors lets an attacker embed the target page in an invisible iframe and trick victims into clicking
+- [hunt-cloud-misconfig](skills/hunt-cloud-misconfig/SKILL.md) — S3 listing：Hunt cloud / infrastructure misconfigurations. AWS: public S3 buckets (s3:GetObject anonymous), permissive bucket policies (PutObjectAcl public-write), exposed
+- [hunt-cors](skills/hunt-cors/SKILL.md) — HUNT-CORS — Cross-Origin Resource Sharing Misconfiguration：Hunt CORS Misconfiguration — origin-reflection with credentials, null-origin trust, subdomain-regex bypass (unanchored vs unescaped-dot vs prefix-only), pre-fli
+- [hunt-csrf](skills/hunt-csrf/SKILL.md) — hunt-csrf：Hunting skill for csrf vulnerabilities. Built from 18 cited public bug bounty reports including modern variants — SameSite=Lax sibling-subdomain bypass (Argo CD
+- [hunt-deserialization](skills/hunt-deserialization/SKILL.md) — HUNT-DESERIALIZATION — Insecure Deserialization：Hunt Insecure Deserialization — Java gadget chains (ysoserial), PHP object injection (phpggc), Python pickle RCE, .NET BinaryFormatter, Ruby Marshal.load, JNDI/
+- [hunt-dispatch](skills/hunt-dispatch/SKILL.md) — hunt-dispatch：Skill-set loader for /hunt orchestrator. Fingerprints the target, picks the right platform attack skills, and loads the Red Team or WAPT skill set. Use when /hu
+- [hunt-dom](skills/hunt-dom/SKILL.md) — HUNT-DOM — DOM Clobbering / PostMessage / Service Worker / CSS Exfil：Hunt client-side DOM vulnerabilities — DOM Clobbering (overwrite JS globals via HTML injection), PostMessage hijacking (missing origin check), Service Worker ab
+- [hunt-exceptional-conditions](skills/hunt-exceptional-conditions/SKILL.md) — HUNT-EXCEPTIONAL-CONDITIONS — Verbose Errors / Fail-Open (A10:2025)：Hunt mishandling of exceptional conditions — feed an endpoint malformed/unexpected input (wrong type, broken JSON, oversized field, null byte) and make it fail
+- [hunt-file-upload](skills/hunt-file-upload/SKILL.md) — hunt-file-upload：Hunt file upload bugs — RCE via webshell, XSS via SVG/HTML, SSRF via XXE in DOCX, path traversal via filename. Bypass tables (10 techniques): double extension (
+- [hunt-fintech-graphql](skills/hunt-fintech-graphql/SKILL.md) — hunt-fintech-graphql：Hunt fintech-specific GraphQL vulnerabilities: money-movement mutations (transfers, redemptions, withdrawals, card top-ups), ledger/balance/portfolio query IDOR
+- [hunt-forgot-password](skills/hunt-forgot-password/SKILL.md) — hunt-forgot-password：Hunt Forgot Password / Account Recovery Authentication Flaws — 5 distinct patterns: (1) username enumeration via different responses for valid vs invalid email,
+- [hunt-graphql](skills/hunt-graphql/SKILL.md) — hunt-graphql：Hunting skill for graphql vulnerabilities. Built from 26 cited public bug bounty reports across IDOR via node() / GID, mutation IDOR including AI/LLM features,
+- [hunt-grpc](skills/hunt-grpc/SKILL.md) — HUNT-GRPC — gRPC Security：Hunt gRPC vulnerabilities — server reflection enabled (enumerate all services/methods), missing authentication / metadata-stripping on internal endpoints, plain
+- [hunt-host-header](skills/hunt-host-header/SKILL.md) — HUNT-HOST-HEADER — Host Header Injection：Hunt Host Header Injection — password reset poisoning → ATO, web cache poisoning via unkeyed Host/X-Forwarded-Host, routing-based SSRF (Host picks upstream → cl
+- [hunt-html-injection](skills/hunt-html-injection/SKILL.md) — hunt-html-injection：Hunt HTML Injection — user-supplied input is rendered as raw HTML in the response without sanitisation, allowing an attacker to inject arbitrary HTML tags (but
+- [hunt-http-smuggling](skills/hunt-http-smuggling/SKILL.md) — hunt-http-smuggling：Hunt HTTP request smuggling (CL.TE, TE.CL, H2.CL, H2.TE). Cause: front-end proxy and back-end server disagree on where one request ends and the next begins (Con
+- [hunt-idor](skills/hunt-idor/SKILL.md) — hunt-idor：Hunting skill for idor vulnerabilities. Built from 39 cited public bug bounty reports. Use when hunting idor on any target.
+- [hunt-jwt-crypto](skills/hunt-jwt-crypto/SKILL.md) — HUNT-JWT-CRYPTO — Forgeable JSON Web 令牌s (A04 Cryptographic Failures)：通用技能：安全攻防与红队相关工作流，具体用法见技能目录。
+- [hunt-k8s](skills/hunt-k8s/SKILL.md) — HUNT-K8S — Kubernetes & Docker Security：Hunt Kubernetes & Docker — API anonymous access, kubelet 10250 exec (SPDY/WebSocket, NOT plain POST) and the simpler /run primitive, etcd 2379 unauth, dashboard
+- [hunt-laravel](skills/hunt-laravel/SKILL.md) — HUNT-LARAVEL — Laravel Specific Vulnerabilities：Hunt Laravel specific vulnerabilities — Debug mode leakage (APP_DEBUG=true exposes full stack trace + env vars), Laravel Telescope/Horizon dashboard unauthorize
+- [hunt-ldap](skills/hunt-ldap/SKILL.md) — HUNT-LDAP — LDAP Injection & XPath Injection：Hunt LDAP Injection and XPath Injection — authentication bypass, blind char-by-char attribute exfiltration, AD user/group enumeration, XML-store XPath bypass. C
+- [hunt-lfi](skills/hunt-lfi/SKILL.md) — HUNT-LFI — Local / Remote File Inclusion & Path Traversal：Hunt Local File Inclusion (LFI), Remote File Inclusion (RFI), and Path Traversal — /etc/passwd read, log poisoning → RCE, PHP filter-chain RCE (no upload needed
+- [hunt-llm-ai](skills/hunt-llm-ai/SKILL.md) — hunt-llm-ai：Hunt LLM/AI feature bugs — prompt injection, indirect injection, exfiltration via tool-use/markdown, ASCII smuggling, agentic AI security (OWASP Agentic Apps 20
+- [hunt-mfa-bypass](skills/hunt-mfa-bypass/SKILL.md) — hunt-mfa-bypass：Hunt MFA / 2FA bypass — 7 distinct patterns. (1) MFA not enforced on sensitive endpoints (password change, email change accept without MFA challenge), (2) MFA-s
+- [hunt-misc](skills/hunt-misc/SKILL.md) — hunt-misc：Hunting skill for misc vulnerabilities. Built from public bug bounty reports. Use when hunting misc on any target.
+- [hunt-nextjs](skills/hunt-nextjs/SKILL.md) — HUNT-NEXTJS — Next.js / SSR Framework Vulnerabilities：Hunt Next.js specific vulnerabilities — Server Actions arbitrary function execution, Middleware auth bypass via static asset paths, ISR cache poisoning, Image O
+- [hunt-nodejs](skills/hunt-nodejs/SKILL.md) — HUNT-NODEJS — Node.js Specific Vulnerabilities：Hunt Node.js specific vulnerabilities — Prototype Pollution → RCE chains (lodash/merge/assign), Express trust proxy misconfiguration, child_process/eval injecti
+- [hunt-nosqli](skills/hunt-nosqli/SKILL.md) — HUNT-NOSQLI — NoSQL Injection：Hunt NoSQL Injection — MongoDB operator injection ($where, $regex, $gt, $ne), CouchDB, Redis command injection, auth bypass via NoSQLi, data dump. Use when targ
+- [hunt-ntlm-info](skills/hunt-ntlm-info/SKILL.md) — hunt-ntlm-info：Hunt NTLM/Negotiate information disclosure on internet-reachable IIS/SharePoint/Exchange. Anonymous NTLM Type-2 challenge capture leaks NetBIOS domain, internal
+- [hunt-oauth](skills/hunt-oauth/SKILL.md) — hunt-oauth：Hunting skill for oauth vulnerabilities. Built from 22 cited public bug bounty reports. Use when hunting oauth on any target.
+- [hunt-open-redirect](skills/hunt-open-redirect/SKILL.md) — HUNT-OPEN-REDIRECT — Open Redirect：通用技能：安全攻防与红队相关工作流，具体用法见技能目录。
+- [hunt-race-condition](skills/hunt-race-condition/SKILL.md) — hunt-race-condition：Hunting skill for race condition vulnerabilities. Built from 10 cited public bug bounty reports including modern HTTP/2 single-packet attack cases (James Kettle
+- [hunt-rag-vector](skills/hunt-rag-vector/SKILL.md) — hunt-rag-vector：Hunt vector-store / embedding-layer weaknesses in RAG pipelines (OWASP LLM08 Vector and Embedding Weaknesses) — persistent corpus poisoning that survives across
+- [hunt-rce](skills/hunt-rce/SKILL.md) — hunt-rce：Hunting skill for rce vulnerabilities. Built from 87 cited public bug bounty reports. Use when hunting rce on any target.
+- [hunt-saml](skills/hunt-saml/SKILL.md) — Find SAML endpoints：Hunt SAML / SSO attacks. Patterns: XML Signature Wrapping (XSW) — modify Assertion while keeping Signature valid by relocating signed element, comment injection
+- [hunt-session](skills/hunt-session/SKILL.md) — hunt-session：Hunt Session Management vulnerabilities — session fixation (no regeneration on login), insufficient invalidation on logout / password-change / email-change, pre
+- [hunt-shadow-api](skills/hunt-shadow-api/SKILL.md) — hunt-shadow-api：Hunt shadow / zombie / undocumented API surface (OWASP API9 Improper Inventory Management) — enumerate the full API version history (v1/v2/beta/legacy paths, he
+- [hunt-sharepoint](skills/hunt-sharepoint/SKILL.md) — hunt-sharepoint：Hunt Microsoft SharePoint Server (2013/2016/2019/Subscription Edition) on-prem farms — anonymous endpoint enumeration, version disclosure, legacy SOAP login byp
+- [hunt-source-leak](skills/hunt-source-leak/SKILL.md) — HUNT-SOURCE-LEAK — Source Code & Build Artifact Leakage：Hunt source code and build artifact leakage — JavaScript source maps (.js.map) reconstructing TypeScript/ES6 source, Swagger/OpenAPI JSON endpoint discovery, .e
+- [hunt-spa-api](skills/hunt-spa-api/SKILL.md) — hunt-spa-api：Discover a single-page-app's hidden backend API from its public JS bundle, then test that API for broken access control / missing authentication. One of the hig
+- [hunt-springboot](skills/hunt-springboot/SKILL.md) — HUNT-SPRINGBOOT — Spring Boot Specific Vulnerabilities：Hunt Spring Boot specific vulnerabilities — Actuator endpoints (heapdump, env, loggers, mappings, shutdown), Spring Expression Language (SpEL) injection → RCE,
+- [hunt-sqli](skills/hunt-sqli/SKILL.md) — hunt-sqli：Hunting skill for sqli vulnerabilities. Built from 29 cited public bug bounty reports including modern NoSQL injection (Rocket.Chat CVE-2021-22911 MongoDB $rege
+- [hunt-ssrf](skills/hunt-ssrf/SKILL.md) — hunt-ssrf：Hunting skill for ssrf vulnerabilities. Built from 34 cited public bug bounty reports including AWS metadata SSRF (HackerOne $25k Analytics PDF, Shopify Exchang
+- [hunt-ssti](skills/hunt-ssti/SKILL.md) — hunt-ssti：Hunt server-side template injection (SSTI) across Jinja2 (Flask/Django), Twig (Symfony), Freemarker (Java), ERB (Rails), Spring, Velocity, Mako, Thymeleaf, Smar
+- [hunt-subdomain](skills/hunt-subdomain/SKILL.md) — hunt-subdomain：Hunting skill for subdomain takeover vulnerabilities. Includes modern provider fingerprints — Microsoft Azure DevOps `cloudapp.azure.com` regional-pool re-issue
+- [hunt-tls-network](skills/hunt-tls-network/SKILL.md) — HUNT-TLS-NETWORK — TLS/SSL & DNS Security：Hunt TLS/SSL and DNS misconfigurations — missing HSTS (downgrade attack), weak cipher suites, expired/invalid certificates, mTLS bypass, missing SPF/DKIM/DMARC
+- [hunt-websocket](skills/hunt-websocket/SKILL.md) — HUNT-WEBSOCKET — WebSocket Security：Hunt WebSocket vulnerabilities — Cross-Site WebSocket Hijacking (CSWSH), missing/weak Origin validation on the WS handshake, no per-message authentication, mess
+- [hunt-xss](skills/hunt-xss/SKILL.md) — hunt-xss：Hunting skill for xss vulnerabilities. Built from 29 cited public bug bounty reports. Use when hunting xss on any target. For markup injection that reflects raw
+- [hunt-xxe](skills/hunt-xxe/SKILL.md) — hunt-xxe：Hunting skill for xxe vulnerabilities. Built from 21 cited public bug bounty reports including SVG-upload XXE, Office-doc (PPTX/DOCX) XXE, SOAP XXE, SAML Assert
+- [inbox-triage](skills/inbox-triage/SKILL.md) — inbox-triage：收件箱分类 + 起草回复：四类分组、按 VIP 排序，只读只起草，绝不发送。
+- [ios-redteam-pipeline](skills/ios-redteam-pipeline/SKILL.md) — App Store search API (no auth, no scraping needed)：End-to-end iOS red-team pipeline — IPA acquisition (App Store extraction, TestFlight, enterprise/ad-hoc sideload), class-dump/Hopper/Ghidra static analysis, Inf
+- [m365-entra-attack](skills/m365-entra-attack/SKILL.md) — For each owned domain：Microsoft 365 / Entra ID red-team attack chain — current 2026 reality. AADSTS code reference, user enumeration vectors (with hardening status), Smart Lockout ma
+- [meme-coin-audit](skills/meme-coin-audit/SKILL.md) — MEME COIN & 令牌 SECURITY AUDIT：通用技能：安全攻防与红队相关工作流，具体用法见技能目录。
+- [mid-engagement-ir-detection](skills/mid-engagement-ir-detection/SKILL.md) — mid-engagement-ir-detection：Methodology for detecting client SOC patches, attacker activity, and security-state changes that occur DURING a red-team engagement — and converting those obser
+- [offensive-osint](skills/offensive-osint/SKILL.md) — offensive-osint：Operational arsenal for authorized external red-team and bug-bounty recon. Concrete probes, wordlists, regexes, dorks, curl one-liners for: subdomain enum, Grap
+- [okta-attack](skills/okta-attack/SKILL.md) — Tenant subdomains often match the brand：Okta-as-IdP red-team attack chain — tenant discovery, user enumeration (multiple vectors), authentication flow analysis (factors enumeration, push-notification
+- [osint-methodology](skills/osint-methodology/SKILL.md) — OSINT Methodology — External Red-Team Edition：Plan and run OSINT for authorized red-team reconnaissance and external attack-surface assessments. Use for seed discovery, asset expansion and enrichment, expos
+- [permission-audit](skills/permission-audit/SKILL.md) — permission-audit：连接器权限审计：逐个报读写范围和审批设置，只检查不改。
+- [proxy-subscription-mgmt](skills/proxy-subscription-mgmt/SKILL.md) — Cross-Platform Proxy Deployment and Subscription Management (Security-Hardened Guide)：通用技能：安全攻防与红队相关工作流，具体用法见技能目录。
+- [recon-scope-triage](skills/recon-scope-triage/SKILL.md) — recon-scope-triage：Triage ASM/recon output for ownership before testing — separate the target's real assets from namespace-collision noise. Automated recon keyword-matches on the
+- [redteam-mindset](skills/redteam-mindset/SKILL.md) — redteam-mindset：Red-team operator discipline — the mindset corrections that separate offensive testing from defensive WAPT. Built from authorized red-team work where conservati
+- [redteam-report-template](skills/redteam-report-template/SKILL.md) — redteam-report-template：Client-facing red-team deliverable format — codifies the Subject / Observations / Description / Impact / Recommendation / PoC structure used for external red-te
+- [security-and-hardening](skills/security-and-hardening/SKILL.md) — Security and Hardening：Hardens code against vulnerabilities. Use when auditing an input handler for vulnerabilities, when handling user input, authentication, data storage, or externa
+- [security-arsenal](skills/security-arsenal/SKILL.md) — SECURITY ARSENAL：Security payloads, bypass tables, wordlists, gf pattern names, always-rejected bug list, and conditionally-valid-with-chain table. Use when you need specific pa
+- [social-security-payment-history-job-change-no-gap](skills/social-security-payment-history-job-change-no-gap/SKILL.md) — 社保缴费记录，换工作别断缴：通用技能：安全攻防与红队相关工作流，具体用法见技能目录。
+- [supply-chain-attack-recon](skills/supply-chain-attack-recon/SKILL.md) — supply-chain-attack-recon：External recon for software supply-chain attack surface — package-namespace squatting candidates, dependency-confusion vulnerabilities, GitHub Actions injection
+- [triage-validation](skills/triage-validation/SKILL.md) — TRIAGE & VALIDATION：Finding validation before writing any report — 7-Question Gate (all 7 questions), 4 pre-submission gates, always-rejected list, conditionally valid with chain t
+- [vmware-vcenter-attack](skills/vmware-vcenter-attack/SKILL.md) — Build info endpoint (often public; revealing exact patch level)：VMware vSphere / vCenter Server external attack matrix — version fingerprinting, the high-impact CVE chain (CVE-2021-21972 vRealize unauth file upload, CVE-2021
+- [web2-recon](skills/web2-recon/SKILL.md) — WEB2 RECON PIPELINE：Web2 recon pipeline — subdomain enumeration (subfinder, Chaos API, assetfinder), live host discovery (dnsx, httpx), URL crawling (katana, waybackurls, gau), dir
+- [web3-audit](skills/web3-audit/SKILL.md) — WEB3 SMART CONTRACT AUDIT：Smart contract security audit — 10 DeFi bug classes (accounting desync, access control, incomplete path, off-by-one, oracle, ERC4626, reentrancy, flash loan, si
+
+### 生活日常与提醒（27）
+
+- [air-bad-outing-reminder](skills/air-bad-outing-reminder/SKILL.md) — 空气不好出门提醒：通用技能：生活日常与提醒相关工作流，具体用法见技能目录。
+- [bedtime-lights-off-story-white-noise-one-line](skills/bedtime-lights-off-story-white-noise-one-line/SKILL.md) — 睡前关灯故事白噪音，一句话全停：通用技能：生活日常与提醒相关工作流，具体用法见技能目录。
+- [bedtime-story-generator](skills/bedtime-story-generator/SKILL.md) — 睡前故事一键生成，娃点名要听新的：通用技能：生活日常与提醒相关工作流，具体用法见技能目录。
+- [cainiao-station-pickup-code](skills/cainiao-station-pickup-code/SKILL.md) — 菜鸟驿站取件，取件码攒一屏：通用技能：生活日常与提醒相关工作流，具体用法见技能目录。
+- [community-outage-alert](skills/community-outage-alert/SKILL.md) — 社区停水停电预警：通用技能：生活日常与提醒相关工作流，具体用法见技能目录。
+- [date-reminder](skills/date-reminder/SKILL.md) — 约会不用记在脑子里：通用技能：生活日常与提醒相关工作流，具体用法见技能目录。
+- [express-exception-watch](skills/express-exception-watch/SKILL.md) — 快递异常件提醒：通用技能：生活日常与提醒相关工作流，具体用法见技能目录。
+- [express-pickup-codes](skills/express-pickup-codes/SKILL.md) — 一键查快递：通用技能：生活日常与提醒相关工作流，具体用法见技能目录。
+- [family-location-one-tap-ask-safe-duo](skills/family-location-one-tap-ask-safe-duo/SKILL.md) — 家人定位一键问，平安不用夺命连环问：通用技能：生活日常与提醒相关工作流，具体用法见技能目录。
+- [fridge-groceries-expiry-reminder](skills/fridge-groceries-expiry-reminder/SKILL.md) — 冰箱食材过期提醒：通用技能：生活日常与提醒相关工作流，具体用法见技能目录。
+- [hive-box-timeout-fee-locker-full](skills/hive-box-timeout-fee-locker-full/SKILL.md) — 丰巢超时费，柜子满了别白跑：通用技能：生活日常与提醒相关工作流，具体用法见技能目录。
+- [home-one-tap-lights-menu-entryway-mo](skills/home-one-tap-lights-menu-entryway-mo/SKILL.md) — 到家一键开灯报菜，玄关不用摸黑：通用技能：生活日常与提醒相关工作流，具体用法见技能目录。
+- [hue-lights-one-line-control](skills/hue-lights-one-line-control/SKILL.md) — Hue 灯光一句话控制：通用技能：生活日常与提醒相关工作流，具体用法见技能目录。
+- [important-date-countdown](skills/important-date-countdown/SKILL.md) — 重要日子倒计时：通用技能：生活日常与提醒相关工作流，具体用法见技能目录。
+- [kid-dismissal-one-tap-confirm-pickup-group](skills/kid-dismissal-one-tap-confirm-pickup-group/SKILL.md) — 孩子放学一键确认，接送不再群里刷屏：通用技能：生活日常与提醒相关工作流，具体用法见技能目录。
+- [moji-weather-rainstorm-alert](skills/moji-weather-rainstorm-alert/SKILL.md) — 墨迹天气暴雨预警：通用技能：生活日常与提醒相关工作流，具体用法见技能目录。
+- [muse-outfit-changer](skills/muse-outfit-changer/SKILL.md) — Muse Outfit Changer — 给 Muse 换衣服：Give Muse a new outfit — change Dodo's avatar clothes by occasion, season, weather, festival or mood. Triggers: 换衣服, 换装, 换身衣服, 穿什么, 今天穿什么, 换个造型, 穿喜庆点, 冬装, 夏装, 新
+- [office-auto-focus](skills/office-auto-focus/SKILL.md) — 到公司自动开专注，手机自己安静下来：通用技能：生活日常与提醒相关工作流，具体用法见技能目录。
+- [pomodoro-one-tap](skills/pomodoro-one-tap/SKILL.md) — 专注番茄一键开，手机自己锁上：通用技能：生活日常与提醒相关工作流，具体用法见技能目录。
+- [sf-express-ship-valuables](skills/sf-express-ship-valuables/SKILL.md) — 顺丰寄贵重件，保价和时效先算清：通用技能：生活日常与提醒相关工作流，具体用法见技能目录。
+- [steam-taptap-wishlist-all-time-low-reminder](skills/steam-taptap-wishlist-all-time-low-reminder/SKILL.md) — Steam和TapTap愿望单，史低提醒别错过：通用技能：生活日常与提醒相关工作流，具体用法见技能目录。
+- [tailscale-remote-connect-home-devices](skills/tailscale-remote-connect-home-devices/SKILL.md) — Tailscale 远程连家里设备：通用技能：生活日常与提醒相关工作流，具体用法见技能目录。
+- [utility-gas-payment-no-late-fee](skills/utility-gas-payment-no-late-fee/SKILL.md) — 水电燃气缴费别逾期：通用技能：生活日常与提醒相关工作流，具体用法见技能目录。
+- [vpngate-auto-sub](skills/vpngate-auto-sub/SKILL.md) — vpngate-home：日本家宽技能包：通用技能：生活日常与提醒相关工作流，具体用法见技能目录。
+- [weather-change-outing-reminder](skills/weather-change-outing-reminder/SKILL.md) — 天气突变出门提醒：通用技能：生活日常与提醒相关工作流，具体用法见技能目录。
+- [weather-outfit-tomorrow](skills/weather-outfit-tomorrow/SKILL.md) — 天气加穿搭，明天穿什么不用纠结：通用技能：生活日常与提醒相关工作流，具体用法见技能目录。
+- [winter-break-childcare-plan](skills/winter-break-childcare-plan/SKILL.md) — 寒假托管计划，适合12月发：通用技能：生活日常与提醒相关工作流，具体用法见技能目录。
+
+### 社交媒体与平台运营（42）
+
+- [bilibili-video-notes](skills/bilibili-video-notes/SKILL.md) — B站长视频整理笔记：通用技能：社交媒体与平台运营相关工作流，具体用法见技能目录。
+- [comments-questions-daily](skills/comments-questions-daily/SKILL.md) — 评论区问题日报：通用技能：社交媒体与平台运营相关工作流，具体用法见技能目录。
+- [competitor-social-research](skills/competitor-social-research/SKILL.md) — Competitor Social Research：Use when the user wants to research competitors' social media strategy, compare brands or creators, find what content is working in a niche, identify content ga
+- [creator-one-draft-multi-platform](skills/creator-one-draft-multi-platform/SKILL.md) — 自媒体人一稿多平台不用重写三遍：通用技能：社交媒体与平台运营相关工作流，具体用法见技能目录。
+- [creator-profile-teardown](skills/creator-profile-teardown/SKILL.md) — Creator Profile Teardown：Use when the user wants to analyze a creator, influencer, founder, or brand social account and understand positioning, content pillars, outlier posts, hooks, fo
+- [creator-topics](skills/creator-topics/SKILL.md) — 自媒体人选题不用刷到半夜：通用技能：社交媒体与平台运营相关工作流，具体用法见技能目录。
+- [douyin-found-good-stuff-save-no](skills/douyin-found-good-stuff-save-no/SKILL.md) — 抖音刷到的好东西，先存下来别冲动买：通用技能：社交媒体与平台运营相关工作流，具体用法见技能目录。
+- [douyin-open-cli](skills/douyin-open-cli/SKILL.md) — Douyin Open CLI：使用 douyin-open-cli 完成抖音开放平台扫码授权、作品列表与文本查询、收藏作品查询，以及 CLI 帮助和版本管理；不用于抖音内部研发平台或任意第三方 CLI。
+- [douyin-streak-checkin](skills/douyin-streak-checkin/SKILL.md) — 抖音火花每日签到（dy签到）：通用技能：社交媒体与平台运营相关工作流，具体用法见技能目录。
+- [facebook-page-manage](skills/facebook-page-manage/SKILL.md) — Facebook 主页管理：通用技能：社交媒体与平台运营相关工作流，具体用法见技能目录。
+- [fxtwitter-post-reader](skills/fxtwitter-post-reader/SKILL.md) — FxTwitter Post Reader：通用技能：社交媒体与平台运营相关工作流，具体用法见技能目录。
+- [instagram-account-assistant](skills/instagram-account-assistant/SKILL.md) — Instagram 账户助手：通用技能：社交媒体与平台运营相关工作流，具体用法见技能目录。
+- [instagram-dm](skills/instagram-dm/SKILL.md) — Instagram 私信：通用技能：社交媒体与平台运营相关工作流，具体用法见技能目录。
+- [kuaishou-livestream-order](skills/kuaishou-livestream-order/SKILL.md) — 快手老铁直播下单，冲动期先过一晚：通用技能：社交媒体与平台运营相关工作流，具体用法见技能目录。
+- [messenger-message-summary](skills/messenger-message-summary/SKILL.md) — Messenger 消息汇总：通用技能：社交媒体与平台运营相关工作流，具体用法见技能目录。
+- [one-tap-generate-xiaohongshu-draft-photo](skills/one-tap-generate-xiaohongshu-draft-photo/SKILL.md) — 一键生成小红书草稿，拍完照就能发版：通用技能：社交媒体与平台运营相关工作流，具体用法见技能目录。
+- [outlier-post-finder](skills/outlier-post-finder/SKILL.md) — Outlier Post Finder：Use when the user wants to find posts, videos, reels, shorts, tweets, or social content that overperformed versus a creator, brand, or competitor baseline. Find
+- [slack-discussion-summary](skills/slack-discussion-summary/SKILL.md) — Slack 讨论汇总：通用技能：社交媒体与平台运营相关工作流，具体用法见技能目录。
+- [slack-gif-creator](skills/slack-gif-creator/SKILL.md) — Slack GIF Creator：Knowledge and utilities for creating animated GIFs optimized for Slack. Provides constraints, validation tools, and animation concepts. Use when users request a
+- [social](skills/social/SKILL.md) — Social Content：When the user wants organic social content for LinkedIn, X, Instagram, TikTok, or Facebook, or asks what to post, which format to favor, or from which account:
+- [social-calendar-friend-birthday-night](skills/social-calendar-friend-birthday-night/SKILL.md) — 社交加日历，朋友生日再也不忘：通用技能：社交媒体与平台运营相关工作流，具体用法见技能目录。
+- [social-content-calendar](skills/social-content-calendar/SKILL.md) — social-content-calendar：4 周内容日历：读 IG 分析 + 品牌声音，出电子表格草稿，只出草稿不发布。
+- [social-data-review](skills/social-data-review/SKILL.md) — 社交数据复盘：通用技能：社交媒体与平台运营相关工作流，具体用法见技能目录。
+- [social-listening-brief](skills/social-listening-brief/SKILL.md) — Social Listening Brief：Use when the user wants a social listening report about what people are saying about a brand, person, product, topic, category, or niche across public social pl
+- [threads-dm](skills/threads-dm/SKILL.md) — Threads 私信：通用技能：社交媒体与平台运营相关工作流，具体用法见技能目录。
+- [threads-posting-analytics](skills/threads-posting-analytics/SKILL.md) — Threads 发帖和看数据：通用技能：社交媒体与平台运营相关工作流，具体用法见技能目录。
+- [trend-discovery](skills/trend-discovery/SKILL.md) — Trend Discovery：Use when the user wants to discover trending social topics, hashtags, sounds, posts, reels, shorts, creators, or formats in a niche. Searches public trend and d
+- [wechat-bill-reconcile](skills/wechat-bill-reconcile/SKILL.md) — 微信账单对账，导出再让 Muse 算：通用技能：社交媒体与平台运营相关工作流，具体用法见技能目录。
+- [wechat-chat-search](skills/wechat-chat-search/SKILL.md) — 微信聊天记录找东西：通用技能：社交媒体与平台运营相关工作流，具体用法见技能目录。
+- [wechat-work-dingtalk-notices](skills/wechat-work-dingtalk-notices/SKILL.md) — 企业微信和钉钉通知，先帮你写成不挨骂版：通用技能：社交媒体与平台运营相关工作流，具体用法见技能目录。
+- [wechat_article_video](skills/wechat_article_video/SKILL.md) — Download video from WeChat articles：通用技能：社交媒体与平台运营相关工作流，具体用法见技能目录。
+- [weibo-trending-gossip](skills/weibo-trending-gossip/SKILL.md) — 微博热搜吃瓜，先帮你分清真假时间线：通用技能：社交媒体与平台运营相关工作流，具体用法见技能目录。
+- [weread-highlights-export-cards](skills/weread-highlights-export-cards/SKILL.md) — 微信读书划线，导出成自己的卡片：通用技能：社交媒体与平台运营相关工作流，具体用法见技能目录。
+- [x-cli](skills/x-cli/SKILL.md) — x-cli：Full-featured X/Twitter toolkit — read, search, post, interact, DMs, lists, polls, trends. Cookie auth, proxy support, no API keys needed.
+- [x-longform-post](skills/x-longform-post/SKILL.md) — X Long-Form Post Writer：Write X articles that sound human with a 24-pattern AI slop detector. Post writer, humanizer checklist, ASCII diagrams.
+- [x-post-reader](skills/x-post-reader/SKILL.md) — Read & Browse X/Twitter：Read and browse X/Twitter without login or an API key - read a post (including long-form X Articles), unroll threads, read replies and comments, list a user's t
+- [x-reader](skills/x-reader/SKILL.md) — x-reader：Read source URLs from X/Twitter, articles, YouTube, Bilibili, podcasts, WeChat, Xiaohongshu, Telegram, RSS, and the open web. Use when the user provides a link
+- [x_auto_reply_pre_send_check](skills/x_auto_reply_pre_send_check/SKILL.md) — X Auto-Reply Pre-Send Check：通用技能：社交媒体与平台运营相关工作流，具体用法见技能目录。
+- [x_post_fetch](skills/x_post_fetch/SKILL.md) — Read X Posts and Threads：通用技能：社交媒体与平台运营相关工作流，具体用法见技能目录。
+- [xhs-check](skills/xhs-check/SKILL.md) — xhs-check：通用技能：社交媒体与平台运营相关工作流，具体用法见技能目录。
+- [xiaohongshu-guide-dehype-comments-real-content](skills/xiaohongshu-guide-dehype-comments-real-content/SKILL.md) — 小红书攻略去水分，评论区才是正文：通用技能：社交媒体与平台运营相关工作流，具体用法见技能目录。
+- [zhihu-top-voted-dissent](skills/zhihu-top-voted-dissent/SKILL.md) — 知乎高赞先看反对，省得被带节奏：通用技能：社交媒体与平台运营相关工作流，具体用法见技能目录。
+
+### 编程开发与工程（47）
+
+- [algorithmic-art](skills/algorithmic-art/SKILL.md) — algorithmic-art：Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. Use this when users request creating art using code, generati
+- [antialgorithm](skills/antialgorithm/SKILL.md) — antialgorithm：'Stops the safe, average, comfortable pick that AI reaches for first. Use when a creative choice is left open to the agent: ideas, names, story, game mechanics,
+- [archify](skills/archify/SKILL.md) — Archify：Create validated architecture, workflow, sequence, data-flow, lifecycle/state, ERD, class, tree, timeline, and waterfall diagrams as explorable standalone HTML
+- [baoyu-diagram](skills/baoyu-diagram/SKILL.md) — Diagram Generator：Create professional diagrams with configurable dark/light theme via CSS custom properties. Use this skill whenever the user asks for any kind of technical or co
+- [break](skills/break/SKILL.md) — Break：Renders a component you choose under every scenario that can reach it on a temporary page and stress tests it.
+- [browser-testing-with-devtools](skills/browser-testing-with-devtools/SKILL.md) — Browser Testing with DevTools：Tests in real browsers via Chrome DevTools MCP. Use when building or debugging anything that runs in a browser. Use when you need to inspect the DOM, capture co
+- [chrome-extensions](skills/chrome-extensions/SKILL.md) — Chrome Extensions：通用技能：编程开发与工程相关工作流，具体用法见技能目录。
+- [ci-cd-and-automation](skills/ci-cd-and-automation/SKILL.md) — CI/CD and Automation：Automates CI/CD pipeline setup. Use when setting up or modifying build and deployment pipelines. Use when you need to automate quality gates, configure test run
+- [clone-website](skills/clone-website/SKILL.md) — Clone a website：Rebuild existing web pages as working local code, matching their real content, assets, responsive layout, and interactions. Use for website cloning, replication
+- [code-review-and-quality](skills/code-review-and-quality/SKILL.md) — Code Review and Quality：Conducts multi-axis code review. Use before merging any change. Use when reviewing code written by yourself, another agent, or a human. Use when you need to ass
+- [code-reviewer](skills/code-reviewer/SKILL.md) — Code Reviewer：Use this skill to review code. It supports both local changes (staged or working tree)
+- [code-simplification](skills/code-simplification/SKILL.md) — Code Simplification：Simplifies code for clarity. Use when refactoring code for clarity without changing behavior. Use when code works but is harder to read, maintain, or extend tha
+- [debugging-and-error-recovery](skills/debugging-and-error-recovery/SKILL.md) — Debugging and Error Recovery：Guides systematic root-cause debugging. Use when tests fail, builds break, something that worked yesterday broke, behavior doesn't match expectations, or you en
+- [deprecation-and-migration](skills/deprecation-and-migration/SKILL.md) — Deprecation and Migration：Manages deprecation and migration. Use when removing old systems, APIs, or features. Use when migrating users from one implementation to another. Use when migra
+- [dev-error-translate-plain-language](skills/dev-error-translate-plain-language/SKILL.md) — 程序员报错先翻译成人话：通用技能：编程开发与工程相关工作流，具体用法见技能目录。
+- [finishing-a-development-branch](skills/finishing-a-development-branch/SKILL.md) — Finishing a Development Branch：Use when implementation is complete, all tests pass, and you need to decide how to integrate the work
+- [git-workflow-and-versioning](skills/git-workflow-and-versioning/SKILL.md) — Git Workflow and Versioning：Structures git workflow practices. Use when making any code change. Use when committing, branching, resolving conflicts, splitting uncommitted work in a messy w
+- [github-repo-browse](skills/github-repo-browse/SKILL.md) — GitHub 仓库不用自己翻：通用技能：编程开发与工程相关工作流，具体用法见技能目录。
+- [icm-architect](skills/icm-architect/SKILL.md) — ICM Architect：Design a process, idea or body of knowledge into an ICM (Interpretable Context Methodology) workspace, where folder structure is the agent architecture, or rest
+- [imagegen-frontend-web](skills/imagegen-frontend-web/SKILL.md) — HARD OUTPUT RULE — READ FIRST：Elite frontend image-direction skill for generating premium, conversion-aware website design references. CRITICAL OUTPUT RULE — generate ONE separate horizontal
+- [keenable](skills/keenable/SKILL.md) — Keenable：Web search with ranked sources and snippets, plus page fetch as markdown. Works without an API key. Trigger phrases: keenable, keenable search, web search, read
+- [knap](skills/knap/SKILL.md) — Knap：Render Markdown from templates and structured data using Knap CLI. Use when the user asks to apply a Knap template, turn JSON or CSV data into notes, batch-gene
+- [modern-web-guidance](skills/modern-web-guidance/SKILL.md) — Modern Web Guidance：通用技能：编程开发与工程相关工作流，具体用法见技能目录。
+- [observability-and-instrumentation](skills/observability-and-instrumentation/SKILL.md) — Observability and Instrumentation：Instruments code so production behavior is visible and diagnosable. Use when adding logging, metrics, tracing, or alerting. Use when shipping any feature that r
+- [ohmyrust](skills/ohmyrust/SKILL.md) — ohmyrust：Autonomous Rust engineering skill and CLI toolkit for AI coding agents. Scaffolds clean Rust projects (CLI, library, Axum service, workspace, GPU GUIs: anomalyc
+- [performance-optimization](skills/performance-optimization/SKILL.md) — Performance Optimization：Optimizes application performance across frontend, backend, queries, and databases. Use when performance requirements exist, when you suspect performance regres
+- [ponytail](skills/ponytail/SKILL.md) — ponytail：Lazy senior dev mode: the smallest change that fully solves the task, and a reply a busy human understands in one read. Use on any coding task (writing, fixing,
+- [proof-of-work](skills/proof-of-work/SKILL.md) — Proof of Work：通用技能：编程开发与工程相关工作流，具体用法见技能目录。
+- [python-testing-patterns](skills/python-testing-patterns/SKILL.md) — Python Testing Patterns：Implement comprehensive testing strategies with pytest, fixtures, mocking, and test-driven development. Use when writing Python tests, setting up test suites, o
+- [receiving-code-review](skills/receiving-code-review/SKILL.md) — Code Review Reception：Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable - requires technical
+- [regression-hunting](skills/regression-hunting/SKILL.md) — Regression Hunting: Diff-Based Re-Testing：Use when re-testing a target you've hunted before, on a retainer/continuous-scope program, or any time the question is "what changed since last time?" rather th
+- [replit-online-apps](skills/replit-online-apps/SKILL.md) — Replit 在线写应用：通用技能：编程开发与工程相关工作流，具体用法见技能目录。
+- [requesting-code-review](skills/requesting-code-review/SKILL.md) — Requesting Code Review：Use when completing tasks, implementing major features, or before merging to verify work meets requirements
+- [rust-anything](skills/rust-anything/SKILL.md) — Migration to Rust with rust-anything：Port or migrate TypeScript/JavaScript, Python, C, Go, Ruby, Java, Kotlin, PHP, C#, PowerShell and Swift to Rust with the rust-anything CLI or MCP tools, from on
+- [scrapecreators-api](skills/scrapecreators-api/SKILL.md) — ScrapeCreators API：通用技能：编程开发与工程相关工作流，具体用法见技能目录。
+- [scrapling-official](skills/scrapling-official/SKILL.md) — Scrapling：Scrape web pages using Scrapling with HTTP requests, stealth browsers, JavaScript rendering, browser actions, API response capture, concurrent spiders, and adap
+- [slopbane](skills/slopbane/SKILL.md) — slopbane：Use when building, redesigning, auditing or polishing any interface, source code or product copy so it does not read as an AI template: websites, landing pages,
+- [state-machine](skills/state-machine/SKILL.md) — State machine：Renders every state of a component you choose on a throwaway page, with mock data and a switcher, so you can work on each state.
+- [stop-slop](skills/stop-slop/SKILL.md) — Stop Slop：Remove AI writing patterns from prose. Use when drafting, editing, or reviewing text to eliminate predictable AI tells.
+- [sublinkpro](skills/sublinkpro/SKILL.md) — SublinkPro AI Skill：Manage SublinkPro proxy subscriptions via its REST API — add/query nodes, build and share subscriptions, manage airports, templates (incl. AI template editing),
+- [systematic-debugging](skills/systematic-debugging/SKILL.md) — Systematic Debugging：Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes
+- [test-driven-development](skills/test-driven-development/SKILL.md) — Test-Driven Development：Drives development with tests using the red-green-refactor loop. Use when implementing any logic, fixing any bug, or changing any behavior. Use when you need to
+- [using-git-worktrees](skills/using-git-worktrees/SKILL.md) — Using Git Worktrees：Use when starting feature work that needs isolation from current workspace or before executing implementation plans - ensures an isolated workspace exists via n
+- [vercel-site-deploy-watch](skills/vercel-site-deploy-watch/SKILL.md) — Vercel 网站部署盯着：通用技能：编程开发与工程相关工作流，具体用法见技能目录。
+- [vimax](skills/vimax/SKILL.md) — vimax：Use ViMax to plan a storyboard, render a video, or inspect a ViMax project or job.
+- [web-artifacts-builder](skills/web-artifacts-builder/SKILL.md) — Web Artifacts Builder：Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS, shadcn/ui). Use for
+- [webapp-testing](skills/webapp-testing/SKILL.md) — Web Application Testing：Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI behavior, capturing br
+
+### 自动化工具与系统运维（27）
+
+- [baidu-pan-find-files](skills/baidu-pan-find-files/SKILL.md) — 百度网盘文件太多，用目录表定位：通用技能：自动化工具与系统运维相关工作流，具体用法见技能目录。
+- [baidu-pan-find-files-link-index-catalog](skills/baidu-pan-find-files-link-index-catalog/SKILL.md) — 百度网盘找文件，链接汇总成目录：通用技能：自动化工具与系统运维相关工作流，具体用法见技能目录。
+- [benchmark-account-updates-monitor](skills/benchmark-account-updates-monitor/SKILL.md) — 对标账户动态监控：通用技能：自动化工具与系统运维相关工作流，具体用法见技能目录。
+- [box-file-manage](skills/box-file-manage/SKILL.md) — Box 文件管理：通用技能：自动化工具与系统运维相关工作流，具体用法见技能目录。
+- [cloud_only_execution](skills/cloud_only_execution/SKILL.md) — Work in the Cloud, Never on the Local Machine：通用技能：自动化工具与系统运维相关工作流，具体用法见技能目录。
+- [drafts-low-alert](skills/drafts-low-alert/SKILL.md) — 存稿不足预警：通用技能：自动化工具与系统运维相关工作流，具体用法见技能目录。
+- [dropbox-cloud-drive](skills/dropbox-cloud-drive/SKILL.md) — Dropbox 网盘：通用技能：自动化工具与系统运维相关工作流，具体用法见技能目录。
+- [gcp-proxy](skills/gcp-proxy/SKILL.md) — Google Cloud 节点与订阅配置 Skill：规划、检查与生成 Google Cloud 上的个人 VPN / 代理节点及订阅配置；比较 WireGuard、VLESS / Xray、Hysteria 2，核对免费额度、访问限制和凭据安全。适用于用户提出 Google Cloud、代理协议、节点订阅、Mihomo、sing-box 或 Shadowrocket 配
+- [geo-sleuth](skills/geo-sleuth/SKILL.md) — geo-sleuth (v2)：Geolocate or chronolocate a photo with tool-verified reasoning (where was this taken / when was it taken / photo geolocation / geo-guessing). Given one or more
+- [google-drive-find-files](skills/google-drive-find-files/SKILL.md) — Google Drive 找文件：通用技能：自动化工具与系统运维相关工作流，具体用法见技能目录。
+- [inspiration-assets-auto-archive](skills/inspiration-assets-auto-archive/SKILL.md) — 灵感素材自动归档：通用技能：自动化工具与系统运维相关工作流，具体用法见技能目录。
+- [last30days](skills/last30days/SKILL.md) — last30days v4.8.1: Research Any Topic from the Last 30 Days：Research the last 30 days; doctor diagnoses broken sources.
+- [local-turnstile-route](skills/local-turnstile-route/SKILL.md) — Turnstile 本地正解 (Local Turnstile Route)：通用技能：自动化工具与系统运维相关工作流，具体用法见技能目录。
+- [opencli-adapter-author](skills/opencli-adapter-author/SKILL.md) — Adapter authoring：Build or improve an OpenCLI JS adapter using observed site behavior, existing adapters and browser API evidence. For ad-hoc browser interaction, see opencli-bro
+- [opencli-autofix](skills/opencli-autofix/SKILL.md) — OpenCLI AutoFix — Automatic Adapter Self-Repair：Automatically fix broken OpenCLI adapters when commands fail. Load this skill when an opencli command fails — it guides you through collecting a trace artifact,
+- [opencli-browser](skills/opencli-browser/SKILL.md) — Browser tools for agents：Drive Chrome with OpenCLI to inspect pages, interact with logged-in sites, capture API evidence, and manage native tabs, groups and windows. For reusable adapte
+- [opencli-usage](skills/opencli-usage/SKILL.md) — OpenCLI：Discover and invoke OpenCLI capabilities for websites and Chrome. Find commands, inspect schemas, interpret results and choose browser or adapter tools.
+- [paste_carrier_check](skills/paste_carrier_check/SKILL.md) — Copy-ready paste carrier check：通用技能：自动化工具与系统运维相关工作流，具体用法见技能目录。
+- [pending-shipment-timeout-alert](skills/pending-shipment-timeout-alert/SKILL.md) — 待发货超时预警：通用技能：自动化工具与系统运维相关工作流，具体用法见技能目录。
+- [product-demand-research](skills/product-demand-research/SKILL.md) — Product Demand Research：Use when the user wants to validate a product idea, find pain points, mine demand signals, discover objections, or gather voice-of-customer language from Reddit
+- [quark-cloud-drive-drama-resources-favorites](skills/quark-cloud-drive-drama-resources-favorites/SKILL.md) — 夸克网盘追剧资源，收藏先整理再看：通用技能：自动化工具与系统运维相关工作流，具体用法见技能目录。
+- [research-brief](skills/research-brief/SKILL.md) — research-brief：带出处的研究回答：拆子问题、优先一手来源，5 句答案 + 选项表 + 无法验证清单。
+- [smart-search](skills/smart-search/SKILL.md) — 智能搜索路由器：基于 opencli 命令的智能搜索路由器。当用户想要使用 OpenCLI、CLI 或 API 搜索、查询、查找或研究信息时，尤其是涉及指定网站、社交媒体、技术资料、新闻、购物、旅游、求职、金融或中文内容时，务必使用此 skill
+- [super-computer-control](skills/super-computer-control/SKILL.md) — Super Computer Control：Control the user's Windows PC, Linux cloud VM, and Android phone as one system: the SSH/Tailscale bridge, Windows-MCP desktop control, keyboard-first Windows, p
+- [web-mentions-monitor](skills/web-mentions-monitor/SKILL.md) — 全网提及监控：通用技能：自动化工具与系统运维相关工作流，具体用法见技能目录。
+- [web-scraper](skills/web-scraper/SKILL.md) — web-scraper：Ethical web scraping — selectors, pagination, robots.txt, and rate limits — use when extracting data from websites responsibly.
+- [zapier-link-thousands-apps](skills/zapier-link-thousands-apps/SKILL.md) — Zapier 连接几千个应用：通用技能：自动化工具与系统运维相关工作流，具体用法见技能目录。
+
+### 营销增长与 SEO（63）
+
+- [ab-testing](skills/ab-testing/SKILL.md) — A/B Test Setup：When the user wants to plan, run, or read A/B tests, or asks a judgement call on one: is the result real, can we stop, which version won, is this worth testing
+- [ad-creative](skills/ad-creative/SKILL.md) — Ad Creative：When the user wants to write or judge ad creative, or asks which ad, hook, or angle to run or kill: headlines, primary text, and variations for Google, Meta, Li
+- [ad-library-teardown](skills/ad-library-teardown/SKILL.md) — Ad Library Teardown：Use when the user wants to analyze active ads from Meta/Facebook, Google, or LinkedIn ad libraries; tear down a competitor's messaging; extract hooks, offers, C
+- [ad-spend-over-budget-alert](skills/ad-spend-over-budget-alert/SKILL.md) — 广告花费超标报警：通用技能：营销增长与 SEO相关工作流，具体用法见技能目录。
+- [ads](skills/ads/SKILL.md) — Paid Ads：When the user wants to plan, run, or fix paid ads on Google, Meta, and LinkedIn, or asks a judgement call on them: are ads worth it, which channel or budget spl
+- [aeo-geo-optimizer](skills/aeo-geo-optimizer/SKILL.md) — AEO/GEO Optimizer：Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO) specialist. Optimize content and websites to appear in AI-generated answers from ChatG
+- [ai-seo](skills/ai-seo/SKILL.md) — AI SEO：When the user wants to get cited and recommended in AI answers (ChatGPT, Perplexity, AI Overviews), or asks why AI cites a competitor, which content gets cited,
+- [analytics](skills/analytics/SKILL.md) — Analytics Tracking：When the user wants to set up or audit analytics, or asks whether a metric or number is calculated right, what to track, or how to name events: tracking plans,
+- [aso](skills/aso/SKILL.md) — ASO Audit：When the user wants to audit or optimize an App Store or Google Play listing, or asks which title, keywords, or screenshots to pick or why downloads are low: su
+- [attribution](skills/attribution/SKILL.md) — Attribution：When the user wants to work out which marketing drives revenue, or asks whether a channel is really working, which numbers to trust, or how to credit podcasts a
+- [audience-research](skills/audience-research/SKILL.md) — Audience Research：Use when the user wants to evaluate a creator, influencer, or brand audience using public profile signals, TikTok audience demographics, follower/following data
+- [churn-prevention](skills/churn-prevention/SKILL.md) — Churn Prevention：When the user wants to reduce churn, or asks why customers cancel, whether to offer a discount or pause: cancellation flows, exit surveys, save offers, dunning
+- [co-marketing](skills/co-marketing/SKILL.md) — co-marketing：When the user wants co-marketing partners or joint campaigns, or asks whether a partner fits, a size mismatch matters, or how to split work and leads: integrati
+- [cold-email](skills/cold-email/SKILL.md) — Cold Email Writing：When the user wants to write or run B2B cold outbound, or asks whether an opener, reason to reach out, or email works or why nobody replies: cold emails, follow
+- [community-marketing](skills/community-marketing/SKILL.md) — Community Marketing：When the user wants to build or grow an online community, or asks whether a community is worth it, where to host it, or why members stay quiet: Discord, Slack,
+- [competitor-price-drop-instant-alert](skills/competitor-price-drop-instant-alert/SKILL.md) — 竞品降价第一时间知道：通用技能：营销增长与 SEO相关工作流，具体用法见技能目录。
+- [competitor-profiling](skills/competitor-profiling/SKILL.md) — Competitor Profiling：When the user wants to research competitors into dated profiles, or asks what a rival charges, claims, or is doing, or whether a conclusion about them is fair:
+- [competitors](skills/competitors/SKILL.md) — Competitor & Alternative Pages：When the user wants to create or audit comparison and alternative pages ('X vs Y', 'X alternative', 'best X alternatives'), or asks what a public page may say a
+- [conversion-tracking](skills/conversion-tracking/SKILL.md) — Conversion Tracking：When the user wants to set up, audit, or fix conversion tracking to Google Ads, Meta, GA4, LinkedIn, and TikTok, or asks why conversions are missing or doubled:
+- [copywriting](skills/copywriting/SKILL.md) — Copywriting：When the user wants to write or rewrite page copy (homepage, landing, pricing, feature), or asks which headline, promise, or message to lead with. Diagnoses the
+- [cro](skills/cro/SKILL.md) — Conversion Rate Optimization (CRO)：When the user wants more conversions from a page or form, or asks why a page isn't converting, what to change first, or whether to add or remove a field or elem
+- [customer-research](skills/customer-research/SKILL.md) — Customer Research：When the user wants to run or synthesize customer research, or asks what customer quotes, reviews, or feedback really mean, what is safe to conclude, and what t
+- [directory-submissions](skills/directory-submissions/SKILL.md) — Directory Submissions：When the user wants to list a product in startup, SaaS, AI, MCP, and review directories, or asks which directories are worth it or whether listings are working:
+- [events](skills/events/SKILL.md) — Event Marketing：When the user wants to plan, run, sponsor, or speak at events, or asks whether an event or booth is worth the money: webinars, conferences, booths, meetups, sho
+- [free-tools](skills/free-tools/SKILL.md) — Free Tool Strategy (Engineering as Marketing)：When the user wants to plan or build a free tool as marketing, or asks whether a tool idea is worth building or which one to pick: calculators, graders, generat
+- [influencer-marketing](skills/influencer-marketing/SKILL.md) — Influencer & Creator Marketing：When the user wants creator, influencer, or ambassador partnerships, or asks which creators fit, what to pay, which rights to buy, or whether a sponsorship work
+- [influencer-prospecting](skills/influencer-prospecting/SKILL.md) — Influencer Prospecting：Use when the user wants to find creators, influencers, affiliates, or social accounts in a niche for outreach, partnerships, sponsorships, UGC, seeding, or comp
+- [klaviyo-email-marketing](skills/klaviyo-email-marketing/SKILL.md) — Klaviyo 邮件营销：通用技能：营销增长与 SEO相关工作流，具体用法见技能目录。
+- [launch](skills/launch/SKILL.md) — Launch Strategy：When the user wants to plan a product or feature launch, or asks whether it's ready, when to announce, or how to get noticed: Product Hunt, beta and early acces
+- [lead-magnets](skills/lead-magnets/SKILL.md) — Lead Magnets：When the user wants to plan or improve a lead magnet, or asks what to give away for emails or how much to ask in return (gating, form fields): checklists, templ
+- [link-building](skills/link-building/SKILL.md) — Link Building：When the user wants backlinks and mentions that lift rankings and AI citations, or asks how to get sites to link, whether a link tactic is safe, or where to buy
+- [maimai-referral-check](skills/maimai-referral-check/SKILL.md) — 脉脉求内推，人脉帖先看真假：通用技能：营销增长与 SEO相关工作流，具体用法见技能目录。
+- [marketing-council](skills/marketing-council/SKILL.md) — Marketing Council：When the user wants several expert takes on a marketing decision, or asks what a famous marketer would say about it: a simulated board (Seth Godin, David Ogilvy
+- [marketing-ideas](skills/marketing-ideas/SKILL.md) — Marketing Ideas for SaaS：When the user wants marketing ideas or growth tactics for a software product, or asks what to try to get attention or the next customers with little time or bud
+- [marketing-loops](skills/marketing-loops/SKILL.md) — Marketing Loops：When the user wants a recurring marketing job an AI agent runs on a cadence or trigger, or asks what a weekly or daily automated check should do, remember, and
+- [marketing-plan](skills/marketing-plan/SKILL.md) — Marketing Plan：When the user wants a full marketing or go-to-market plan for a client, an advised company, or their own product, or asks how to sequence or prioritize several
+- [marketing-psychology](skills/marketing-psychology/SKILL.md) — Marketing Psychology & Mental Models：When the user wants to apply psychology to marketing, or asks why buyers behave or value things as they do, or whether a persuasion tactic is honest: biases, me
+- [meta-ads-assistant](skills/meta-ads-assistant/SKILL.md) — Meta 广告助手：通用技能：营销增长与 SEO相关工作流，具体用法见技能目录。
+- [onboarding](skills/onboarding/SKILL.md) — Onboarding CRO：When the user wants better onboarding and activation, or asks why new users don't stick or what the first session should do: first-run experience, aha moments,
+- [paywalls](skills/paywalls/SKILL.md) — Paywall and Upgrade Screen CRO：When the user wants to create or improve in-app paywalls and upgrade moments, or asks when or how hard to ask free users to pay (after they've seen value): upgr
+- [popups](skills/popups/SKILL.md) — Popup CRO：When the user wants to create or improve popups, modals, slide-ins, sticky bars, and banners, or asks whether one will help or annoy and when to show it: exit i
+- [pricing](skills/pricing/SKILL.md) — Pricing Strategy：When the user wants to set pricing and packaging, or asks what to charge, whether to raise prices, or how to move existing customers: tiers, value metrics, per-
+- [product-marketing](skills/product-marketing/SKILL.md) — Product Marketing Context：When the user wants to create or update the product marketing context doc (.agents/product-marketing.md), or asks what belongs in it or whether positioning or I
+- [programmatic-seo](skills/programmatic-seo/SKILL.md) — Programmatic SEO：When the user wants SEO pages at scale from templates and data, or asks whether a page set will rank or look thin: location, integration, comparison, directory,
+- [promo-commission-daily-report](skills/promo-commission-daily-report/SKILL.md) — 推广佣金日报：通用技能：营销增长与 SEO相关工作流，具体用法见技能目录。
+- [prospecting](skills/prospecting/SKILL.md) — Prospecting：When the user wants to find and qualify prospects for outbound, or asks who to target first, which signal to prioritize, or where to spot buyers with the proble
+- [public-relations](skills/public-relations/SKILL.md) — Public Relations & Earned Media：When the user wants press and media coverage, or asks what to say to a reporter, whether a story is newsworthy, or how to handle a crisis: pitches, press releas
+- [qinbaobao-growth-curve](skills/qinbaobao-growth-curve/SKILL.md) — 亲宝宝生长曲线，疫苗本拍照存档：通用技能：营销增长与 SEO相关工作流，具体用法见技能目录。
+- [referrals](skills/referrals/SKILL.md) — Referral & Affiliate Programs：When the user wants referral and affiliate programs or word of mouth, or asks what to reward, how much to pay, or which loop to start with: refer-a-friend incen
+- [reverse-engineer-marketing](skills/reverse-engineer-marketing/SKILL.md) — Reverse Engineer Marketing：When the user wants to know how another company grew and what to copy, or asks what a competitor did and when: a dated log of their moves against their traffic
+- [revops](skills/revops/SKILL.md) — RevOps：When the user wants to design revenue operations, or asks when a lead is ready for sales or why sales and marketing disagree on lead quality: lifecycle stages,
+- [sales-client-followup-small-book-book](skills/sales-client-followup-small-book-book/SKILL.md) — 销售跟客户不用记小本本：通用技能：营销增长与 SEO相关工作流，具体用法见技能目录。
+- [sales-enablement](skills/sales-enablement/SKILL.md) — Sales Enablement：When the user wants sales collateral, or asks what to give a champion or rep, or how to answer an objection or make the case: decks, one-pagers, objection handl
+- [sales-followup-script](skills/sales-followup-script/SKILL.md) — 销售跟进话术不用现编：通用技能：营销增长与 SEO相关工作流，具体用法见技能目录。
+- [schema](skills/schema/SKILL.md) — Schema Markup：When the user wants to add, fix, or validate schema markup (JSON-LD), or asks which type fits a page or whether some markup is allowed: product, review, recipe,
+- [seo-audit](skills/seo-audit/SKILL.md) — SEO Audit：When the user wants to audit or diagnose SEO, or asks why traffic dropped, a page won't rank, or whether a setup like canonicals, hreflang, or redirects is righ
+- [shipping-and-launch](skills/shipping-and-launch/SKILL.md) — Shipping and Launch：Prepares production launches. Use when preparing to deploy to production, or when asking what needs to be in place before shipping. Use when you need a pre-laun
+- [signup](skills/signup/SKILL.md) — Signup Flow CRO：When the user wants better signup, registration, and trial start flows, or asks which fields or steps to cut or whether to require a card: SSO and drop-off befo
+- [site-architecture](skills/site-architecture/SKILL.md) — Site Architecture：When the user wants to plan or restructure a website, or asks which pages they need or where something belongs: hierarchy, navigation, URL structure, internal l
+- [sms](skills/sms/SKILL.md) — SMS Marketing：When the user wants SMS, MMS, or WhatsApp marketing, or asks whether texting is worth it or a message is allowed: abandoned cart, win-back, and promo texts, Wha
+- [swan-home-cleaning-booking-pricing](skills/swan-home-cleaning-booking-pricing/SKILL.md) — 天鹅到家保洁预约，计价先问清：通用技能：营销增长与 SEO相关工作流，具体用法见技能目录。
+- [xueqiu-influencer-opinion-separate-facts](skills/xueqiu-influencer-opinion-separate-facts/SKILL.md) — 雪球大V观点，先分事实和喊单：通用技能：营销增长与 SEO相关工作流，具体用法见技能目录。
+- [yuque-knowledge-base-new-hire-onboarding-catalog](skills/yuque-knowledge-base-new-hire-onboarding-catalog/SKILL.md) — 语雀知识库，新人入职先看目录：通用技能：营销增长与 SEO相关工作流，具体用法见技能目录。
+
+### 视频音频与多媒体（68）
+
+- [actress-ranking](skills/actress-ranking/SKILL.md) — actress-ranking：日本/欧美女优榜单：通用技能：视频音频与多媒体相关工作流，具体用法见技能目录。
+- [agent-caption](skills/agent-caption/SKILL.md) — agent-caption — SKILL：通用技能：视频音频与多媒体相关工作流，具体用法见技能目录。
+- [album-find-photos-no-scroll](skills/album-find-photos-no-scroll/SKILL.md) — 相册找照片不用翻：通用技能：视频音频与多媒体相关工作流，具体用法见技能目录。
+- [album-text-home-old-photo](skills/album-text-home-old-photo/SKILL.md) — 相册加文字，家里老照片自己会讲故事：通用技能：视频音频与多媒体相关工作流，具体用法见技能目录。
+- [aliyun-drive-photo-backup-dedupe-no-scroll](skills/aliyun-drive-photo-backup-dedupe-no-scroll/SKILL.md) — 阿里云盘照片备份，查重不用翻相册：通用技能：视频音频与多媒体相关工作流，具体用法见技能目录。
+- [animated-short-film](skills/animated-short-film/SKILL.md) — Animated Short Film Pipeline (Muse AI)：Skill dựng phim hoạt hình ngắn từ đầu đến cuối trên Muse AI: thu thập yêu cầu (thời lượng, ngôn ngữ, tỷ lệ khung hình), vẽ character sheets, chốt kịch bản story
+- [banana3-3d-poster](skills/banana3-3d-poster/SKILL.md) — Banana 3 → 3D Spatial Typography Poster Skill (`banana3-3d-poster`)：通用技能：视频音频与多媒体相关工作流，具体用法见技能目录。
+- [brandkit](skills/brandkit/SKILL.md) — BRANDKIT IMAGE GENERATION SKILL：Premium brand-kit image generation skill for creating high-end brand-guidelines boards, logo systems, identity decks, and visual-world presentations. Trained fo
+- [browser-video-recording](skills/browser-video-recording/SKILL.md) — Browser Video Recording：Create polished 60 fps 4:3 4K browser screen-recording style videos from Codex in-app browser captures, with browser-only crop, natural macOS cursor styling, de
+- [cinematic-video-master](skills/cinematic-video-master/SKILL.md) — cinematic-video-master：将用户简短的影视创意转化为具有导演思维、电影摄影质感与自然生命力的 Muse 视频作品。适用于从一句话创作人物、风景、婚礼、生活纪实、广告、动作或叙事视频，以及对这些作品进行艺术指导和迭代。不用于单纯的确定性剪辑、转码或文件管理。
+- [clean_version_film_mix](skills/clean_version_film_mix/SKILL.md) — Clean-Version Film Mix：通用技能：视频音频与多媒体相关工作流，具体用法见技能目录。
+- [commute-one-tap-playlist-schedule](skills/commute-one-tap-playlist-schedule/SKILL.md) — 通勤一键歌单日程全就位，戴耳机就走：通用技能：视频音频与多媒体相关工作流，具体用法见技能目录。
+- [douban-books-films-music-checklist-ratings-water](skills/douban-books-films-music-checklist-ratings-water/SKILL.md) — 豆瓣书影音清单，评分先去一遍水：通用技能：视频音频与多媒体相关工作流，具体用法见技能目录。
+- [experience-engine](skills/experience-engine/SKILL.md) — The Experience Engine: Full-Spectrum Game Design Methodology：通用技能：视频音频与多媒体相关工作流，具体用法见技能目录。
+- [ffmpeg-pro](skills/ffmpeg-pro/SKILL.md) — ffmpeg-pro：Master FFmpeg for video/audio conversion, compression, trimming, subtitles, streaming, and batch processing.
+- [game-playtest](skills/game-playtest/SKILL.md) — Game Playtest：Run browser-game playtests and frontend QA. Use when the user asks for smoke tests, screenshot-based verification, browser automation, HUD or overlay review, or
+- [game-studio](skills/game-studio/SKILL.md) — Game Studio：Route early browser-game work. Use when the user needs stack selection and workflow planning across design, implementation, assets, and playtesting before movin
+- [get-prompt-from-image](skills/get-prompt-from-image/SKILL.md) — Get Prompt from Image：Analyze user-provided reference images and reverse-engineer high-fidelity AI image-generation prompts. Use when the user asks to recreate, imitate, reverse-engi
+- [gif-factory](skills/gif-factory/SKILL.md) — GIF 工厂：根据图片或文字制作角色表情包、光栅变画卡、动态海报、动态签名、电影片头、文章封面配色、动态绘本、品牌短片及「vibe 知识大赏」系列知识短视频。按用途选择做法，保留用户已定的画风、素材和要求，导出并检查实际作品。
+- [guizang-material-illustration](skills/guizang-material-illustration/SKILL.md) — Guizang Material Illustration：Generate Guizang-style material illustrations, labeled explanatory visuals, material-styled chart illustrations, and data-first editorial images from articles,
+- [image](skills/image/SKILL.md) — Image：When the user wants to create, generate, edit, or optimize marketing images, or asks which approach to take (generate, design, or photograph): blog heroes, soci
+- [image-brief](skills/image-brief/SKILL.md) — image-brief：出图 brief：3 个图像选项，主体/场景/风格/配色/比例逐字写清，不发任何地方。
+- [image-search-find-assets](skills/image-search-find-assets/SKILL.md) — 图片搜索找素材：通用技能：视频音频与多媒体相关工作流，具体用法见技能目录。
+- [imagegen-frontend-mobile](skills/imagegen-frontend-mobile/SKILL.md) — CORE DIRECTIVE: PREMIUM MOBILE APP IMAGE DIRECTION：Elite mobile app image-generation skill for creating premium, app-native screen concepts and flows. Designed for iOS, Android, and cross-platform mobile product
+- [jianying_web_rebuild](skills/jianying_web_rebuild/SKILL.md) — Jianying Web Rebuild：通用技能：视频音频与多媒体相关工作流，具体用法见技能目录。
+- [mini-game-video](skills/mini-game-video/SKILL.md) — 小游戏宣传视频制作：为小游戏制作实机宣传视频，从真实游玩录制、快剪特效到解说混音与交付验收。当用户要给一款小游戏做宣传视频、预告片时使用，需要游戏文件、时长和画幅。
+- [morandi-cinematic-poster-zeejay](skills/morandi-cinematic-poster-zeejay/SKILL.md) — Morandi Cinematic Poster · Zeejay：Transform a user-supplied personal photograph into a source-faithful, typography-driven Morandi cinematic poster without stars or decorative collage symbols. Us
+- [muse-video-prompt-skill](skills/muse-video-prompt-skill/SKILL.md) — Muse Video Studio — 内置视频实战工作流：Prompt engineering workflow skill for Muse built-in video generation (Muse Video): six-part prompt templates → generation → multi-segment stitching → frame veri
+- [muse-video-skill](skills/muse-video-skill/SKILL.md) — Muse Video — AI 视频前期策划引擎：When the user asks to 策划/构思/设计/写脚本/画分镜 for a video project — e.g. '帮我策划一个广告创意' '这个产品演示视频怎么拍' '帮我写科幻短片的分镜脚本' '给我这个品牌TVC的美术方向'。Not for actual video rendering/comp
+- [muse_video_autopilot](skills/muse_video_autopilot/SKILL.md) — Muse Video Autopilot：Turns rows of a Google Sheet (a title, or a title plus a script or a voice-over) into finished, professionally edited 16:9 faceless YouTube videos in Google Dri
+- [narrated_video_production](skills/narrated_video_production/SKILL.md) — Narrated Video Production：通用技能：视频音频与多媒体相关工作流，具体用法见技能目录。
+- [narrator-ai-cli-skill](skills/narrator-ai-cli-skill/SKILL.md) — narrator-ai-cli — AI Video Narration CLI Skill：通用技能：视频音频与多媒体相关工作流，具体用法见技能目录。
+- [netease-music-playlist-export](skills/netease-music-playlist-export/SKILL.md) — 网易云歌单导出，换平台不用重建：通用技能：视频音频与多媒体相关工作流，具体用法见技能目录。
+- [one-tap-expense-photo-invoice](skills/one-tap-expense-photo-invoice/SKILL.md) — 一键报销拍发票，攒着月底才弄最乱：通用技能：视频音频与多媒体相关工作流，具体用法见技能目录。
+- [phaser-2d-game](skills/phaser-2d-game/SKILL.md) — Phaser 2D Game：Implement 2D browser games with Phaser. Use when the user wants a Phaser, TypeScript, and Vite stack for scenes, gameplay systems, cameras, sprite animation, an
+- [playlist-mood-commute-on-the-go-skip-songs](skills/playlist-mood-commute-on-the-go-skip-songs/SKILL.md) — 歌单加心情，通勤路上不用切歌：通用技能：视频音频与多媒体相关工作流，具体用法见技能目录。
+- [podcast-one-line-generate](skills/podcast-one-line-generate/SKILL.md) — 播客一句话生成：通用技能：视频音频与多媒体相关工作流，具体用法见技能目录。
+- [poster-generator](skills/poster-generator/SKILL.md) — Poster Generator：Generates designer-grade posters, campaign key visuals, event flyers, recruitment posters, and product visuals using pure Text-Only de-themed visual grammar car
+- [qq-music-green-diamond](skills/qq-music-green-diamond/SKILL.md) — QQ音乐绿钻歌单，付费歌先下好：通用技能：视频音频与多媒体相关工作流，具体用法见技能目录。
+- [rea-video](skills/rea-video/SKILL.md) — rea-video：视频制作方式逆向拆解：逆向拆解一条视频是怎么做出来的——逐镜头判断实拍 / 影视片段 / AI 生成 / 3D 渲染 / 2D 动画 / 定格动画 / 代码模板渲染 / 录屏截图 / 静态图推拉 / 静帧，以及实拍是否经过 AI 加工（换脸、对口型、风格化），标出后期叠加层（逐句字幕时间轴、花字、标题、贴纸 / GIF / 表情包、画中画）
+- [reelcue](skills/reelcue/SKILL.md) — ReelCue：Use ReelCue (also called RealQ) to compose original music for a video, match the feel of an optional reference, synchronize sound effects and preserve dialogue.
+- [scene-distillation-zine-v1-3](skills/scene-distillation-zine-v1-3/SKILL.md) — 影像蒸馏 · Scene Distillation Zine v1.3：Transform a user-supplied photo into an expressive minimal zine poster made only from original source-derived illustration, an artistic proposition, emotional t
+- [scenes-gathered-zine-live-flow-v1-0](skills/scenes-gathered-zine-live-flow-v1-0/SKILL.md) — 拾景纸刊实况全流程 v1.0（实况版）：Run the complete Gathered Scenes workflow from a supplied photograph to a static poster, a scene-authored adaptive v0.2 flat paper-tear Apple Live Photo ZIP, an
+- [scenes-gathered-zine-v1-3](skills/scenes-gathered-zine-v1-3/SKILL.md) — 实景拼贴 · Gathered Scenes Zine v1.3：Transform a user-supplied photo into a vertical 3:5 Gathered Scenes Zine poster that anchors truthful photography inside a spacious source-derived abstract illu
+- [screenshot-one-tap-save-todo-poster-no](skills/screenshot-one-tap-save-todo-poster-no/SKILL.md) — 截图一键存待办，海报上的事别再忘：通用技能：视频音频与多媒体相关工作流，具体用法见技能目录。
+- [show-game-ticket-grab-check-seats](skills/show-game-ticket-grab-check-seats/SKILL.md) — 演出球赛抢票先看座：通用技能：视频音频与多媒体相关工作流，具体用法见技能目录。
+- [spotify-find-music-playlist](skills/spotify-find-music-playlist/SKILL.md) — Spotify 找歌建歌单：通用技能：视频音频与多媒体相关工作流，具体用法见技能目录。
+- [starryblu-commercial-tutorial](skills/starryblu-commercial-tutorial/SKILL.md) — Starryblu 官方商业合作视频教程制作技能：为 Starryblu 商业合作制作中文为主的视频教程、5:2 宣传横幅和中英日字幕，严格保留官方原版 Logo、吉祥物与真实 App 界面，执行金融信息核验、合作披露、隐私保护及交付验收。用于制作工作流，不用于自行生成品牌原件或证明官方认证。
+- [subtitle-pro](skills/subtitle-pro/SKILL.md) — subtitle-pro：Create accurate subtitles and captions with timing, formatting standards, SRT/VTT workflows, and QC.
+- [sweety-handdraw-video](skills/sweety-handdraw-video/SKILL.md) — 主题手绘视频：根据主题、文章或讲解稿制作带封面的完整手绘讲解视频。先按真实配音算分镜预算，再设计插画与文字，逐笔描线、上色和按笔顺手写，检查后交付。用于手绘视频、白板动画、文章转手绘讲解；不用于只生成静态插画或只写口播稿。
+- [text-to-speech](skills/text-to-speech/SKILL.md) — 文字转语音：通用技能：视频音频与多媒体相关工作流，具体用法见技能目录。
+- [tft_lineup_codes](skills/tft_lineup_codes/SKILL.md) — TFT Lineup Code Recommendation：通用技能：视频音频与多媒体相关工作流，具体用法见技能目录。
+- [traffic-12123-violation-photo-overview](skills/traffic-12123-violation-photo-overview/SKILL.md) — 交管12123违章，照片先看清再处理：通用技能：视频音频与多媒体相关工作流，具体用法见技能目录。
+- [transcript-intelligence](skills/transcript-intelligence/SKILL.md) — Transcript Intelligence：Use when the user wants to summarize, analyze, or repurpose transcripts from TikTok, Instagram, YouTube, Facebook, X/Twitter, LinkedIn, Rumble, or Reddit video
+- [transcription-pro](skills/transcription-pro/SKILL.md) — transcription-pro：Master transcription — speech-to-text workflows, accuracy optimization, speaker diarization, and transcript management.
+- [true-story-video](skills/true-story-video/SKILL.md) — True Story Video：Use when turning a documented event into a short factual video, extending a chosen cut, handing a story to an editor, or diagnosing a specific short from audien
+- [video](skills/video/SKILL.md) — Video：When the user wants to create video with AI tools or code, or asks which approach to use (screen recording, AI avatar, generated, or templated) or how to make v
+- [video-dubbing](skills/video-dubbing/SKILL.md) — video-dubbing: 视频翻译配音与字幕同步：Translate video/audio into another language with dubbed voice and synchronized subtitles. 完整流水线：抽音轨(16kHz) -> ASR -> AI 翻译 -> 分段 TTS 配音 -> 合并音轨 -> 烧录硬字幕，翻译字幕与配音
+- [video-editor](skills/video-editor/SKILL.md) — video-editor：Creative video editing craft — narrative structure, pacing, cutting technique, sound design, color, project organization. Use when editing YouTube/shorts/docume
+- [video-membership-auto-renewal-cleanup](skills/video-membership-auto-renewal-cleanup/SKILL.md) — 爱奇艺腾讯优酷芒果，会员自动续费大扫除：通用技能：视频音频与多媒体相关工作流，具体用法见技能目录。
+- [video-skills](skills/video-skills/SKILL.md) — 视频技能：视频前期策划和字幕：用 muse-video 做剧本、分镜、美术方向和提示词，用 video-subtitle 做自动字幕烧录。只做前期，不直接出成片。
+- [video-subtitle-translator](skills/video-subtitle-translator/SKILL.md) — Video Subtitle Translator：Transcribe local audio or video, translate timed subtitles, create SRT/VTT/ASS files, and export burned-in or selectable subtitle videos. Use for video translat
+- [video-use](skills/video-use/SKILL.md) — Video Use：Edit any video by conversation. Transcribe, cut, color grade, generate overlay animations, burn subtitles — for talking heads, montages, tutorials, travel, inte
+- [video_production_delivery](skills/video_production_delivery/SKILL.md) — Video Production and Delivery：通用技能：视频音频与多媒体相关工作流，具体用法见技能目录。
+- [voice-clone-tts](skills/voice-clone-tts/SKILL.md) — Voice Clone TTS (VoxCPM2)：Clone a voice from a short reference clip and speak any text with it, using VoxCPM2 through the free public OpenBMB demo. Use when the user wants a voice note /
+- [voice-command-siri-capture-idea-driving-zou](skills/voice-command-siri-capture-idea-driving-zou/SKILL.md) — 喊一声Siri记闪念，开车走路都能存：通用技能：视频音频与多媒体相关工作流，具体用法见技能目录。
+- [web-game-foundations](skills/web-game-foundations/SKILL.md) — Web Game Foundations：Set browser-game architecture before implementation. Use when the user needs engine choice, simulation and render boundaries, input model, asset organization, o
+- [xiaoyuzhou-podcast-timestamps-long-episodes-zhong](skills/xiaoyuzhou-podcast-timestamps-long-episodes-zhong/SKILL.md) — 小宇宙播客时间戳，长节目先看重点：通用技能：视频音频与多媒体相关工作流，具体用法见技能目录。
+
+### 设计与 UI/UX（71）
+
+- [accessibility-engineering](skills/accessibility-engineering/SKILL.md) — Accessibility Engineering：Audits existing interfaces for WCAG 2.2 AA conformance and remediates the violations found. Use when auditing a page or component for accessibility, running axe
+- [anti-ui-slop](skills/anti-ui-slop/SKILL.md) — Stop Making UI Slop：'Stop coding agents from shipping generic UI. Use UIZZE''s 800,000+ real web and iOS screens to build product-specific interfaces, define a design contract, cov
+- [api-and-interface-design](skills/api-and-interface-design/SKILL.md) — API and Interface Design：Guides stable API and interface design. Use when designing APIs, module boundaries, or any public interface. Use when creating REST or GraphQL endpoints, defini
+- [apple-design](skills/apple-design/SKILL.md) — Apple Design Skill：Reviews and improves iOS, macOS, and cross-platform UI/UX designs using Apple's Human Interface Guidelines. Evaluates accessibility, typography, color, layout,
+- [apple-ui-designer](skills/apple-ui-designer/SKILL.md) — Apple UI Designer：Redesign mobile app UI to feel unmistakably Apple-like, iOS-forward, and native. Use this skill when building iOS apps, applying Apple Human Interface Guideline
+- [banner-design](skills/banner-design/SKILL.md) — Banner Design - Multi-Format Creative Banner System：Design banners for social media, ads, website heroes, creative assets, and print. Multiple art direction options with optional generated or supplied visuals. Ac
+- [better-accessibility](skills/better-accessibility/SKILL.md) — Accessibility：Reviews and fixes keyboard and focus behavior, ARIA, accessible names, forms, screen-reader announcements, motion and zoom against WCAG 2.2.
+- [better-colors](skills/better-colors/SKILL.md) — Colors：通用技能：设计与 UI/UX相关工作流，具体用法见技能目录。
+- [better-interface](skills/better-interface/SKILL.md) — Interface：Reviews a screen, flow or whole interface across accessibility, layout, writing, typography, color, UI polish and motion, and returns one ranked report.
+- [better-layout](skills/better-layout/SKILL.md) — Layout：Sets grouping, alignment, reading order, responsive structure and room for translated text, so a layout holds up when it is resized, translated or mirrored.
+- [better-motion](skills/better-motion/SKILL.md) — Motion：Decides what should animate and builds it, with exact values for duration, easing, scale and distance and recipes for enters, exits, icon swaps, shared layout a
+- [better-typography](skills/better-typography/SKILL.md) — Typography：Sets and reviews how text renders, from the type scale and spacing to font features, wrapping, truncation and punctuation.
+- [better-ui](skills/better-ui/SKILL.md) — UI polish：Polishes surfaces and icons with exact values for border radius, optical alignment, shadows and icon states.
+- [brand](skills/brand/SKILL.md) — Brand：Brand voice, visual identity, messaging frameworks, asset management, brand consistency. Activate for branded content, tone of voice, marketing assets, brand co
+- [brand-guidelines](skills/brand-guidelines/SKILL.md) — Anthropic Brand Styling：Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use it when brand color
+- [build-design](skills/build-design/SKILL.md) — Build design：通用技能：设计与 UI/UX相关工作流，具体用法见技能目录。
+- [canva-design-no-ps](skills/canva-design-no-ps/SKILL.md) — Canva 做图不用学 PS：通用技能：设计与 UI/UX相关工作流，具体用法见技能目录。
+- [canvas-design](skills/canvas-design/SKILL.md) — canvas-design：Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, d
+- [design](skills/design/SKILL.md) — Design：通用技能：设计与 UI/UX相关工作流，具体用法见技能目录。
+- [design-system](skills/design-system/SKILL.md) — Design System：通用技能：设计与 UI/UX相关工作流，具体用法见技能目录。
+- [designer-find-assets-no-scroll-drive](skills/designer-find-assets-no-scroll-drive/SKILL.md) — 设计师找素材不用翻硬盘：通用技能：设计与 UI/UX相关工作流，具体用法见技能目录。
+- [designer-revision-feedback](skills/designer-revision-feedback/SKILL.md) — 设计师改稿意见不用猜：通用技能：设计与 UI/UX相关工作流，具体用法见技能目录。
+- [diagram-design](skills/diagram-design/SKILL.md) — Diagram Design：Create branded architecture, architecture delta, IT current-state, flowchart, sequence, state machine, ER/data model, steps, timeline, git graph, swimlane, quad
+- [editorial-designer](skills/editorial-designer/SKILL.md) — Editorial / Fashion UI Designer：Create distinctive, production-grade frontend interfaces with high editorial design quality. Use this skill when the user asks to build web components, pages, a
+- [emails](skills/emails/SKILL.md) — Email Sequence Design：When the user wants to create or improve automated email sequences, or asks what to send, when, or whether an email or flow is working: welcome, onboarding, nur
+- [explain-interface](skills/explain-interface/SKILL.md) — Explain interface：Explains how a website, a visual effect or an animation was built, from a live URL or a screenshot.
+- [figma-design-draft-understand-first](skills/figma-design-draft-understand-first/SKILL.md) — Figma 设计稿看懂再开发：通用技能：设计与 UI/UX相关工作流，具体用法见技能目录。
+- [frontend-design](skills/frontend-design/SKILL.md) — Frontend Design：Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making ch
+- [frontend-ui-engineering](skills/frontend-ui-engineering/SKILL.md) — Frontend UI Engineering：Builds production-quality, accessible, responsive user-facing UIs. Use when building or modifying interfaces and pages, creating components, implementing layout
+- [gemini-frontend-design](skills/gemini-frontend-design/SKILL.md) — Gemini Frontend Design：Design and build polished websites and web apps tailored to the brief. Use when creating or redesigning web interfaces, covering layout, color, typography, cust
+- [gsap-core](skills/gsap-core/SKILL.md) — GSAP Core：Official GSAP skill for the core API — gsap.to(), from(), fromTo(), easing, duration, stagger, defaults, gsap.matchMedia() (responsive, prefers-reduced-motion).
+- [gsap-frameworks](skills/gsap-frameworks/SKILL.md) — GSAP with Vue, Svelte, and Other Frameworks：Official GSAP skill for Vue, Svelte, and other non-React frameworks — lifecycle, scoping selectors, cleanup on unmount. Use when the user wants animation in Vue
+- [gsap-performance](skills/gsap-performance/SKILL.md) — GSAP Performance：Official GSAP skill for performance — prefer transforms, avoid layout thrashing, will-change, batching. Use when optimizing GSAP animations, reducing jank, or w
+- [gsap-plugins](skills/gsap-plugins/SKILL.md) — GSAP Plugins：Official GSAP skill for GSAP plugins — registration, ScrollToPlugin, ScrollSmoother, Flip, Draggable, Inertia, Observer, SplitText, ScrambleText, SVG and physic
+- [gsap-react](skills/gsap-react/SKILL.md) — GSAP with React：Official GSAP skill for React — useGSAP hook, refs, gsap.context(), cleanup. Use when the user wants animation in React or Next.js, or asks about GSAP with Reac
+- [gsap-scrolltrigger](skills/gsap-scrolltrigger/SKILL.md) — GSAP ScrollTrigger：Official GSAP skill for ScrollTrigger — scroll-linked animations, pinning, scrub, triggers. Use when building or recommending scroll-based animation, parallax,
+- [gsap-timeline](skills/gsap-timeline/SKILL.md) — GSAP Timeline：Official GSAP skill for timelines — gsap.timeline(), position parameter, nesting, playback. Use when sequencing animations, choreographing keyframes, or when th
+- [gsap-utils](skills/gsap-utils/SKILL.md) — gsap.utils：Official GSAP skill for gsap.utils — clamp, mapRange, normalize, interpolate, random, snap, toArray, wrap, pipe. Use when the user asks about gsap.utils, clamp,
+- [hallmark](skills/hallmark/SKILL.md) — Hallmark：Design skill for websites and new pages that look designed, not generated. Use when the user asks to build or design something new, or names Hallmark. Never use
+- [hr-interview-scheduling-no-scroll-time](skills/hr-interview-scheduling-no-scroll-time/SKILL.md) — HR约面试不用反复对时间：通用技能：设计与 UI/UX相关工作流，具体用法见技能目录。
+- [huashu-design](skills/huashu-design/SKILL.md) — 花叔Design · Huashu-Design：花叔Design——用HTML做高保真原型、幻灯片、动画、可视化与专家评审。任何新设计100%先出三个方向初稿给用户选（指定风格/品牌也不豁免），选定后才执行。触发词：做原型、App原型、微信小程序、App Store宣传图/商店截图、PPT、幻灯片、动画、设计风格、评审、做个HTML页面、UI mockup、导出MP
+- [impeccable](skills/impeccable/SKILL.md) — impeccable：Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, lan
+- [interface-review](skills/interface-review/SKILL.md) — Interface review：Reviews a branch, pull request or uncommitted change for the interface problems it introduced or regressed, across accessibility, layout, writing, typography, c
+- [ios-glass-ui-designer](skills/ios-glass-ui-designer/SKILL.md) — iOS Glass UI Designer：Redesign mobile app UI to feel unmistakably iOS-native with modern Apple-like glass materials (translucency, blur, depth). Use this skill when designing iOS-fir
+- [ip-as-logo-skill](skills/ip-as-logo-skill/SKILL.md) — IP as Logo：Generate extremely simple, cute, personified square character images with rounded heavy forms, two purposeful character colors, one solid background color, and
+- [json-canvas](skills/json-canvas/SKILL.md) — JSON Canvas Skill：Create and edit JSON Canvas files (.canvas) with nodes, edges, groups, and connections. Use when working with .canvas files, creating visual canvases, mind maps
+- [landing-page-design](skills/landing-page-design/SKILL.md) — Landing Page Design：Complete system for building high converting landing pages: intake questions, page structure, layout selection, conversion copywriting, SEO, plus strict visual
+- [logo-design](skills/logo-design/SKILL.md) — Logo Design：Professional logo and brand-mark design, from brief to production files. Guides discovery and the design brief, concept generation, choosing a mark type (wordma
+- [mailbox-calendar-meeting-no-scroll-chat-history](skills/mailbox-calendar-meeting-no-scroll-chat-history/SKILL.md) — 邮箱加日历，开会不用翻聊天记录：通用技能：设计与 UI/UX相关工作流，具体用法见技能目录。
+- [mekiki](skills/mekiki/SKILL.md) — Mekiki：JP/EN: Use when choosing OSS libraries or tools, comparing GitHub repositories, or verifying packages against slopsquatting before installation. OSSライブラリ・ツールの選定
+- [motion-design](skills/motion-design/SKILL.md) — Motion Design Skill：通用技能：设计与 UI/UX相关工作流，具体用法见技能目录。
+- [muse-tidy-up](skills/muse-tidy-up/SKILL.md) — Figma Tidy Up：通用技能：设计与 UI/UX相关工作流，具体用法见技能目录。
+- [nano-banana-parallax](skills/nano-banana-parallax/SKILL.md) — Nano Banana Parallax：通用技能：设计与 UI/UX相关工作流，具体用法见技能目录。
+- [nearby-find-places-no-scroll-maps](skills/nearby-find-places-no-scroll-maps/SKILL.md) — 附近找店不用翻地图：通用技能：设计与 UI/UX相关工作流，具体用法见技能目录。
+- [offers](skills/offers/SKILL.md) — Offer Design：When the user wants to design or improve the offer itself, or asks why it isn't selling or how to add urgency honestly: value stacking, bonuses, guarantees, sca
+- [pixelcore](skills/pixelcore/SKILL.md) — pixelcore：Builds pixel-art scenes, games, films and seamless loops, stills, posters, UI screens and animated characters that are lit, layered and alive, on a bundled zero
+- [scarlet](skills/scarlet/SKILL.md) — Scarlet：Scarlet AI video-editing workflow guides — 29 Markdown editing skills (dialogue pass, captions, B-roll, color, multi-cam, shorts, podcast, vlog, and more) shipp
+- [scroll-craft](skills/scroll-craft/SKILL.md) — scroll-craft：通用技能：设计与 UI/UX相关工作流，具体用法见技能目录。
+- [scroll-world](skills/scroll-world/SKILL.md) — scroll-world：通用技能：设计与 UI/UX相关工作流，具体用法见技能目录。
+- [scrolltide-ai-studio](skills/scrolltide-ai-studio/SKILL.md) — Scrolltide AI Studio：Build scroll-driven websites (pinned scroll films, layered parallax scenes, paths that draw themselves, sideways reels) starting from the complete source of rea
+- [stitch-enhance-prompt](skills/stitch-enhance-prompt/SKILL.md) — Enhance Prompt for Stitch：Transforms vague UI ideas into polished, Stitch-optimized prompts. Enhances specificity, adds UI/UX keywords, injects design system context, and structures outp
+- [stitch-extract-design-md](skills/stitch-extract-design-md/SKILL.md) — Extract Design System from Frontend Code：通用技能：设计与 UI/UX相关工作流，具体用法见技能目录。
+- [stitch-site-md](skills/stitch-site-md/SKILL.md) — Stitch SITE.md Skill：Analyze a project description or site requirements and synthesize a project constitution into SITE.md for the Stitch Build Loop
+- [taste-skill](skills/taste-skill/SKILL.md) — taste-skill：通用技能：设计与 UI/UX相关工作流，具体用法见技能目录。
+- [teacher-parent-group-notices-no-scroll-edit](skills/teacher-parent-group-notices-no-scroll-edit/SKILL.md) — 老师家长群通知不用反复改：通用技能：设计与 UI/UX相关工作流，具体用法见技能目录。
+- [theme-factory](skills/theme-factory/SKILL.md) — Theme Factory Skill：Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML landing pages, etc. There are 10 pre-set themes with colors/fo
+- [ui-styling](skills/ui-styling/SKILL.md) — UI Styling Skill：Create beautiful, accessible user interfaces with shadcn/ui components (built on Radix UI + Tailwind), Tailwind CSS utility-first styling, and canvas-based visu
+- [ui-ux-pro-max](skills/ui-ux-pro-max/SKILL.md) — UI/UX Pro Max - Design Intelligence：UI/UX design intelligence for web, mobile, and desktop. This skill should be used when designing, building, reviewing, or fixing interfaces, including pages, co
+- [variant](skills/variant/SKILL.md) — Variants：Builds multiple variants of a component you're working on and helps you iterate and pick one.
+- [viewport-audit](skills/viewport-audit/SKILL.md) — Viewport audit：Audits your app at every width from phone to desktop, fixes what breaks or looks awkward and saves annotated before and after screenshots to your desktop.
+- [vipshop-brand-outlet-clearance-tui](skills/vipshop-brand-outlet-clearance-tui/SKILL.md) — 唯品会品牌特卖，清仓款先看退换：通用技能：设计与 UI/UX相关工作流，具体用法见技能目录。
+
+### 财务理财与消费比价（67）
+
+- [618-midyear-sale-price-compare](skills/618-midyear-sale-price-compare/SKILL.md) — 618年中大促比价，适合5月底发：通用技能：财务理财与消费比价相关工作流，具体用法见技能目录。
+- [aihuishou-used-phone-cashback](skills/aihuishou-used-phone-cashback/SKILL.md) — 爱回收旧手机回血：通用技能：财务理财与消费比价相关工作流，具体用法见技能目录。
+- [alipay-bill-sort](skills/alipay-bill-sort/SKILL.md) — 支付宝账单分类：通用技能：财务理财与消费比价相关工作流，具体用法见技能目录。
+- [amap-ride-expense](skills/amap-ride-expense/SKILL.md) — 高德打车记录报销，不用一张张截行程单：通用技能：财务理财与消费比价相关工作流，具体用法见技能目录。
+- [ant-fortune-fund](skills/ant-fortune-fund/SKILL.md) — 蚂蚁财富基金账，涨跌消息别天天刷：通用技能：财务理财与消费比价相关工作流，具体用法见技能目录。
+- [bank-account-one-line-overview](skills/bank-account-one-line-overview/SKILL.md) — 银行账户一句话看清：通用技能：财务理财与消费比价相关工作流，具体用法见技能目录。
+- [beike-house-hunting-bargain-deal-price-neighborhood](skills/beike-house-hunting-bargain-deal-price-neighborhood/SKILL.md) — 贝壳找房砍价，成交价先看同小区：通用技能：财务理财与消费比价相关工作流，具体用法见技能目录。
+- [china-mobile-bill-plan](skills/china-mobile-bill-plan/SKILL.md) — 移动话费套餐，账单来了才知道超了：通用技能：财务理财与消费比价相关工作流，具体用法见技能目录。
+- [china-telecom-broadband-renewal](skills/china-telecom-broadband-renewal/SKILL.md) — 电信宽带到期，续费前先查邻居价：通用技能：财务理财与消费比价相关工作流，具体用法见技能目录。
+- [china-unicom-data-rollover](skills/china-unicom-data-rollover/SKILL.md) — 联通流量总不够，月底结转别浪费：通用技能：财务理财与消费比价相关工作流，具体用法见技能目录。
+- [coupon-expiry-reminder](skills/coupon-expiry-reminder/SKILL.md) — 优惠券过期前提醒：通用技能：财务理财与消费比价相关工作流，具体用法见技能目录。
+- [credit-card-repayment-day-watch](skills/credit-card-repayment-day-watch/SKILL.md) — 信用卡还款日盯防：通用技能：财务理财与消费比价相关工作流，具体用法见技能目录。
+- [credit-card-statement-day-four-cards-no](skills/credit-card-statement-day-four-cards-no/SKILL.md) — 信用卡账单日，四张卡别记混还款日：通用技能：财务理财与消费比价相关工作流，具体用法见技能目录。
+- [cross-border-seller-bad-review](skills/cross-border-seller-bad-review/SKILL.md) — 跨境卖家差评不用逐条翻译：通用技能：财务理财与消费比价相关工作流，具体用法见技能目录。
+- [cross-border-seller-time-zone-late-night-watch-shop](skills/cross-border-seller-time-zone-late-night-watch-shop/SKILL.md) — 跨境卖家时差不用熬夜守店：通用技能：财务理财与消费比价相关工作流，具体用法见技能目录。
+- [deal-hunter](skills/deal-hunter/SKILL.md) — deal-hunter：羊毛与好价巡查：帮用户把"想要的东西"买到最佳优惠，顺带把能白拿的羊毛找出来。核心是全网比价与历史价格核对——确认这一单对这件商品而言是不是此刻最优（历史最低、券后到手价最低、大额券、大幅让利），而不是只盯着错价。覆盖什么值得买、爱Q生活网、V2EX 优惠区、慢慢买、赚客吧、LINUX DO、X(Twitter) 等站点，也支持按关注
+- [dewu-shoes-verify-authenticity-check-auth-notes](skills/dewu-shoes-verify-authenticity-check-auth-notes/SKILL.md) — 得物买鞋验货，真假先看鉴定说明：通用技能：财务理财与消费比价相关工作流，具体用法见技能目录。
+- [didi-ride-invoice-monthly-trips](skills/didi-ride-invoice-monthly-trips/SKILL.md) — 滴滴打车发票，一个月行程一次开齐：通用技能：财务理财与消费比价相关工作流，具体用法见技能目录。
+- [documents-membership-expiry-manager](skills/documents-membership-expiry-manager/SKILL.md) — 证件会员到期总管：通用技能：财务理财与消费比价相关工作流，具体用法见技能目录。
+- [double11-presale-final-payment](skills/double11-presale-final-payment/SKILL.md) — 双十一预售算尾款，适合10月下旬发：通用技能：财务理财与消费比价相关工作流，具体用法见技能目录。
+- [double11-return-window-no-miss](skills/double11-return-window-no-miss/SKILL.md) — 双十一退货期别错过，适合11月发：通用技能：财务理财与消费比价相关工作流，具体用法见技能目录。
+- [dowser](skills/dowser/SKILL.md) — Dowser — Find the Money Hiding in Your Life：Read-only lookup for U.S. class action settlements, CPSC product recalls, credit card statement credits and perks, expiring loyalty points/miles, and birthday f
+- [eleme-bundle-discount-cart-complete](skills/eleme-bundle-discount-cart-complete/SKILL.md) — 饿了么凑满减，购物车帮你配齐：通用技能：财务理财与消费比价相关工作流，具体用法见技能目录。
+- [exchange-rate-price-alert-reminder](skills/exchange-rate-price-alert-reminder/SKILL.md) — 汇率到价提醒：通用技能：财务理财与消费比价相关工作流，具体用法见技能目录。
+- [fliggy-qunar-tongcheng-deal-tickets-ticketing](skills/fliggy-qunar-tongcheng-deal-tickets-ticketing/SKILL.md) — 飞猪去哪儿同程捡漏票，出票再三确认：通用技能：财务理财与消费比价相关工作流，具体用法见技能目录。
+- [flight-deal-price-watch](skills/flight-deal-price-watch/SKILL.md) — 机票捡漏和盯价：通用技能：财务理财与消费比价相关工作流，具体用法见技能目录。
+- [flight-hotel-deal-sentinel](skills/flight-hotel-deal-sentinel/SKILL.md) — 机票酒店捡漏哨兵：通用技能：财务理财与消费比价相关工作流，具体用法见技能目录。
+- [freelancer-payment-chase-speak-up](skills/freelancer-payment-chase-speak-up/SKILL.md) — 自由职业催款不用自己开口：通用技能：财务理财与消费比价相关工作流，具体用法见技能目录。
+- [freelancer-quote-calculate-half-day](skills/freelancer-quote-calculate-half-day/SKILL.md) — 自由职业报价单不用算半天：通用技能：财务理财与消费比价相关工作流，具体用法见技能目录。
+- [hema-fresh-member-day-stockpile-checklist](skills/hema-fresh-member-day-stockpile-checklist/SKILL.md) — 盒马鲜生会员日，囤货清单别冲动：通用技能：财务理财与消费比价相关工作流，具体用法见技能目录。
+- [hot-item-restock-monitor](skills/hot-item-restock-monitor/SKILL.md) — 热销款补货监控：通用技能：财务理财与消费比价相关工作流，具体用法见技能目录。
+- [housing-fund-withdrawal](skills/housing-fund-withdrawal/SKILL.md) — 公积金提取条件，跑窗口前先对清单：通用技能：财务理财与消费比价相关工作流，具体用法见技能目录。
+- [hupu-bargain-posts](skills/hupu-bargain-posts/SKILL.md) — 虎扑直男砍价帖，真假神价先扒皮：通用技能：财务理财与消费比价相关工作流，具体用法见技能目录。
+- [income-tax-deductions](skills/income-tax-deductions/SKILL.md) — 个税专项扣除，材料清单别等申报才找：通用技能：财务理财与消费比价相关工作流，具体用法见技能目录。
+- [invoice-sheets-expense-each-manual-entry](skills/invoice-sheets-expense-each-manual-entry/SKILL.md) — 发票加表格，报销不用一张张手敲：通用技能：财务理财与消费比价相关工作流，具体用法见技能目录。
+- [jd-baitiao-bill](skills/jd-baitiao-bill/SKILL.md) — 京东白条账单，分期费率算成真年化：通用技能：财务理财与消费比价相关工作流，具体用法见技能目录。
+- [jd-price-protection](skills/jd-price-protection/SKILL.md) — 京东保价：通用技能：财务理财与消费比价相关工作流，具体用法见技能目录。
+- [ledger-reminder-subscription-charge-greeting](skills/ledger-reminder-subscription-charge-greeting/SKILL.md) — 记账加提醒，订阅扣款前先打招呼：通用技能：财务理财与消费比价相关工作流，具体用法见技能目录。
+- [membership-subscription-expiry-alert](skills/membership-subscription-expiry-alert/SKILL.md) — 会员订阅到期预警：通用技能：财务理财与消费比价相关工作流，具体用法见技能目录。
+- [mobile-data-watch](skills/mobile-data-watch/SKILL.md) — 话费流量别用超：通用技能：财务理财与消费比价相关工作流，具体用法见技能目录。
+- [mortgage-advance-repayment-worth-it](skills/mortgage-advance-repayment-worth-it/SKILL.md) — 房贷提前还款划不划算：通用技能：财务理财与消费比价相关工作流，具体用法见技能目录。
+- [new-bad-review-instant-alert](skills/new-bad-review-instant-alert/SKILL.md) — 新差评立刻知晓：通用技能：财务理财与消费比价相关工作流，具体用法见技能目录。
+- [pinduoduo-bargain-link](skills/pinduoduo-bargain-link/SKILL.md) — 拼多多砍价链接，先帮你算值不值得砍：通用技能：财务理财与消费比价相关工作流，具体用法见技能目录。
+- [price-hike-renewal-greeting](skills/price-hike-renewal-greeting/SKILL.md) — 涨价续费先打招呼：通用技能：财务理财与消费比价相关工作流，具体用法见技能目录。
+- [price-watch](skills/price-watch/SKILL.md) — price-watch：降价提醒：低于目标价或跌 15% 才报，绝不加购物车、不买。
+- [printify-on-demand-print](skills/printify-on-demand-print/SKILL.md) — Printify 按需打印：通用技能：财务理财与消费比价相关工作流，具体用法见技能目录。
+- [qichacha-tianyancha-check-company-background](skills/qichacha-tianyancha-check-company-background/SKILL.md) — 企查查天眼查先查公司底细：通用技能：财务理财与消费比价相关工作流，具体用法见技能目录。
+- [quickbooks-ledger](skills/quickbooks-ledger/SKILL.md) — QuickBooks 账本：通用技能：财务理财与消费比价相关工作流，具体用法见技能目录。
+- [receipt-matcher](skills/receipt-matcher/SKILL.md) — Receipt Matcher：账单对账：把银行/卡账单逐笔和邮箱收据对上，分已匹配/未匹配/疑似重复三桶，每条带证据。只读，不争议扣款不联系商家。无 Plaid 时用用户贴的账单+Gmail 收据。
+- [secondhand-item-repricing-reminder](skills/secondhand-item-repricing-reminder/SKILL.md) — 闲置宝贝调价提醒：通用技能：财务理财与消费比价相关工作流，具体用法见技能目录。
+- [shopify-no-code-store](skills/shopify-no-code-store/SKILL.md) — Shopify 不会代码也能开店：通用技能：财务理财与消费比价相关工作流，具体用法见技能目录。
+- [shopping-price-compare-find-links](skills/shopping-price-compare-find-links/SKILL.md) — 购物比价找链接：通用技能：财务理财与消费比价相关工作流，具体用法见技能目录。
+- [shopping-price-protection-watch-price-drop](skills/shopping-price-protection-watch-price-drop/SKILL.md) — 购物加价保，买完还帮你盯着降价没：通用技能：财务理财与消费比价相关工作流，具体用法见技能目录。
+- [smzdm-deals-good-price-check-history](skills/smzdm-deals-good-price-check-history/SKILL.md) — 什么值得买爆料，好价先查历史低价：通用技能：财务理财与消费比价相关工作流，具体用法见技能目录。
+- [spring-festival-red-packet-clear-books](skills/spring-festival-red-packet-clear-books/SKILL.md) — 春节红包账记清，适合2月发：通用技能：财务理财与消费比价相关工作流，具体用法见技能目录。
+- [stripe-payments-manage](skills/stripe-payments-manage/SKILL.md) — Stripe 收款管理：通用技能：财务理财与消费比价相关工作流，具体用法见技能目录。
+- [subscription-audit](skills/subscription-audit/SKILL.md) — subscription-audit：订阅扣费审计：12 个月循环扣费成表，只分析不取消。
+- [taobao-order-reconcile](skills/taobao-order-reconcile/SKILL.md) — 淘宝订单对账，确认收货邮件就是账本：通用技能：财务理财与消费比价相关工作流，具体用法见技能目录。
+- [tax-season-deductions](skills/tax-season-deductions/SKILL.md) — 报税季专项扣除，适合3月发：通用技能：财务理财与消费比价相关工作流，具体用法见技能目录。
+- [tiantian-fund-auto-invest](skills/tiantian-fund-auto-invest/SKILL.md) — 天天基金定投日，工资日对齐不拖延：通用技能：财务理财与消费比价相关工作流，具体用法见技能目录。
+- [tonghuashun-watchlist-announcement-earnings-night](skills/tonghuashun-watchlist-announcement-earnings-night/SKILL.md) — 同花顺自选股公告，财报夜里别熬夜看：通用技能：财务理财与消费比价相关工作流，具体用法见技能目录。
+- [tuanyou-gas-telid-charging-price-compare](skills/tuanyou-gas-telid-charging-price-compare/SKILL.md) — 团油加油特来电充电比价：通用技能：财务理财与消费比价相关工作流，具体用法见技能目录。
+- [utilities-broadband-payment-account-number-save-it](skills/utilities-broadband-payment-account-number-save-it/SKILL.md) — 水电煤宽带缴费，户号存好不再翻箱：通用技能：财务理财与消费比价相关工作流，具体用法见技能目录。
+- [web-wide-price-compare-price-drop-radar](skills/web-wide-price-compare-price-drop-radar/SKILL.md) — 全网比价降价雷达：通用技能：财务理财与消费比价相关工作流，具体用法见技能目录。
+- [woodpecker-repair-quote-technician-floor-price](skills/woodpecker-repair-quote-technician-floor-price/SKILL.md) — 啄木鸟维修报价，师傅上门前先有底价：通用技能：财务理财与消费比价相关工作流，具体用法见技能目录。
+- [xianyu-secondhand-seller-reliability](skills/xianyu-secondhand-seller-reliability/SKILL.md) — 闲鱼淘二手，先帮你看卖家靠不靠谱：通用技能：财务理财与消费比价相关工作流，具体用法见技能目录。
+- [year-bonus-tax-calc](skills/year-bonus-tax-calc/SKILL.md) — 年终奖算个税，适合1月发：通用技能：财务理财与消费比价相关工作流，具体用法见技能目录。
