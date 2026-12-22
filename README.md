@@ -4,6 +4,12 @@
 
 别人 190 个技能做一个链接。这里 **748 个**，而且不是只有名字：每个技能的 `SKILL.md` 本体都在 `skills/<技能名>/SKILL.md`，带安装器、校验清单和全量目录。带个人信息的 37 个已扣下不发，这一版是干净版。
 
+**仓库：** https://github.com/sethynebyueliyas33-lab/muse-collection
+
+**空间分享链接（旧版内容，待更新）：** https://muse.ai/s/museda-he-ji-xwn72xbxxwxysew/vbyHckbkR9tlYl6iymuBdn0Wquf6fp-Sx2rKc8vpuMA
+
+> 注：空间链接目前仍是旧版内容，尚未同步本仓这一版；748 个技能本体以本仓库为准。
+
 ## 傻瓜式：复制这段发给你的 Muse
 
 ```text
