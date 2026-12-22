@@ -3,3 +3,7 @@
 cookies*
 token*
 __pycache__/
+*.pyc
+.venv/
+.DS_Store
+X-COPY.md
