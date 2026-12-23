@@ -12,6 +12,10 @@ Checks (read-only):
      to files in the repo (external URLs are not fetched).
   5. README headline numbers match the manifest total / category count,
      with no stale totals left behind.
+  6. Manifest paths are canonical (skills/<name>/SKILL.md) and index-doc
+     links stay inside the repo: an absolute or ../-escaping target that
+     happens to exist on the verifier's disk is broken on GitHub and
+     must not pass on a local file.
 
 Exit code 0 = all checks pass; 1 = at least one failure (each printed).
 """
@@ -80,6 +84,12 @@ def main():
     check(on_disk == set(names),
           f"skills/ bodies == manifest names ({len(on_disk)} on disk)")
 
+    noncanonical = [s["name"] for s in skills
+                    if s["path"] != f"skills/{s['name']}/SKILL.md"]
+    check(not noncanonical,
+          "manifest paths are canonical skills/<name>/SKILL.md"
+          + ("" if not noncanonical else f" ({len(noncanonical)} off, first: {noncanonical[0]})"))
+
     bad = []
     for s in skills:
         path = os.path.join(ROOT, s["path"])
@@ -104,11 +114,15 @@ def main():
             url = m.group(1).strip("<>")
             if re.match(r"^[a-z][a-z0-9+.-]*://|^mailto:|^#", url):
                 continue
-            target = urllib.parse.unquote(url.split("#")[0])
+            target = urllib.parse.unquote(url.split("#")[0].split("?")[0])
             if not target:
                 continue
             total_links += 1
-            if not os.path.exists(os.path.normpath(os.path.join(ROOT, target))):
+            resolved = os.path.normpath(os.path.join(ROOT, target))
+            if os.path.isabs(target) or os.path.commonpath(
+                    [ROOT, resolved]) != ROOT:
+                broken.append(f"{doc} -> {url} (escapes repo)")
+            elif not os.path.exists(resolved):
                 broken.append(f"{doc} -> {url}")
     check(not broken, f"{total_links} relative links, {len(broken)} broken"
           + ("" if not broken else f" (first: {broken[0]})"))
