@@ -42,6 +42,7 @@ python3 install.py --all                  # 全装，不推荐，会互相打架
 | 技能全量目录 | 748 | [SKILLS.md](SKILLS.md) |
 | 安装器 | install.py | [install.py](install.py) |
 | 校验清单 | manifest.json | [manifest.json](manifest.json) |
+| 完整性校验 | verify.py（只查计数/manifest sha256/断链，不执行技能代码） | [verify.py](verify.py) |
 | 结构化目录 | catalog.json | [catalog.json](catalog.json) |
 | 可搜索网页 | index.html | [index.html](index.html) |
 | GitHub 项目库 | 11 仓 | [REPOS.md](REPOS.md) |
