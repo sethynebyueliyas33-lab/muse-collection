@@ -16,6 +16,11 @@ Checks (read-only):
      links stay inside the repo: an absolute or ../-escaping target that
      happens to exist on the verifier's disk is broken on GitHub and
      must not pass on a local file.
+  7. Catalog and manifest agree per skill (category/title/description),
+     not just on the name set and category tally: a category swap that
+     preserves the tally must not pass. skills/ holds nothing but the
+     748 skill dirs, each containing exactly one regular SKILL.md file
+     (no stray entries, extra files, or symlinks).
 
 Exit code 0 = all checks pass; 1 = at least one failure (each printed).
 """
@@ -74,15 +79,35 @@ def main():
     check(len(set(names)) == len(names), "skill names are unique")
     check(set(names) == {s["name"] for s in catalog["skills"]},
           "catalog and manifest name the same skills")
+    catalog_by_name = {s["name"]: s for s in catalog["skills"]}
+    drift = [s["name"] for s in skills
+             if s["name"] in catalog_by_name and any(
+                 catalog_by_name[s["name"]].get(k) != s.get(k)
+                 for k in ("category", "title", "description"))]
+    check(not drift,
+          "catalog per-skill category/title/description match manifest"
+          + ("" if not drift else f" ({len(drift)} drift, first: {drift[0]})"))
 
     # Bodies on disk vs manifest, with sha256 + size per entry.
     on_disk = set()
+    stray = []
     skills_dir = os.path.join(ROOT, "skills")
     for entry in os.listdir(skills_dir):
-        if os.path.isfile(os.path.join(skills_dir, entry, "SKILL.md")):
-            on_disk.add(entry)
+        entry_path = os.path.join(skills_dir, entry)
+        body_path = os.path.join(entry_path, "SKILL.md")
+        if os.path.islink(entry_path) or not os.path.isdir(entry_path):
+            stray.append(f"{entry}: not a plain directory")
+            continue
+        if sorted(os.listdir(entry_path)) != ["SKILL.md"]:
+            stray.append(f"{entry}: contents != [SKILL.md]")
+        if os.path.islink(body_path) or not os.path.isfile(body_path):
+            stray.append(f"{entry}: SKILL.md missing or not a regular file")
+            continue
+        on_disk.add(entry)
     check(on_disk == set(names),
           f"skills/ bodies == manifest names ({len(on_disk)} on disk)")
+    check(not stray, "skills/ has no stray entries, extra files, or symlinks"
+          + ("" if not stray else f" ({len(stray)} stray, first: {stray[0]})"))
 
     noncanonical = [s["name"] for s in skills
                     if s["path"] != f"skills/{s['name']}/SKILL.md"]
